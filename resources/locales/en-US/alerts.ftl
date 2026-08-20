@@ -323,3 +323,42 @@ alerts-category-tech = Tech
 alerts-category-tcg = TCG
 alerts-category-anime = Anime
 alerts-category-status = Status
+
+# --- Games alert bodies (framing text; the news content stays in the source language) ---
+# $name = source/game name.
+games-alert-new-set = A new { $name } set has been released!
+# $name = source/game name.
+games-alert-new-set-author = { $name } - New Set
+# $date = formatted release date.
+games-alert-release-date = Release date: { $date }
+# $count = number of cards.
+games-alert-card-count = { $count } cards
+
+# $name = game/source, $type = localized alert type (from games-type-*).
+games-alert-typed-author = { $name } - { $type }
+# $name = "Minecraft", $type = Release/Snapshot (kept verbatim).
+games-alert-mc-author = { $name } - { $type } Patch Notes
+# $name = GPU vendor.
+games-alert-drivers-author = { $name } - Drivers
+# $name = store.
+games-alert-free-game-author = { $name } - Free Game
+# $author = article author name.
+games-alert-author-footer = Author: { $author }
+# max.length: 80
+games-alert-read-more = Read more
+# max.length: 80
+games-alert-store-page = Store Page
+# max.length: 80
+games-alert-view-changelog = View changelog
+# $name = platform, e.g. Crunchyroll. max.length: 80
+games-alert-read-on = Read on { $name }
+# max.length: 80
+games-alert-download = Download
+# $size = file size. max.length: 80
+games-alert-download-sized = Download ({ $size })
+# max.length: 80
+games-alert-download-page = Download page
+# max.length: 80
+games-alert-release-notes = Release notes
+# $name = store. max.length: 80
+games-alert-claim = Claim it for free on { $name }
