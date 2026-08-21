@@ -372,3 +372,10 @@ games-status-resolved = Resolved
 games-status-postmortem = Post-mortem
 # $name = service. Shown in the config UI.
 games-desc-status = Get status & incident alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
+# Game deals (CheapShark). Shown as the alert author line.
+games-alert-deal-author = Game Deal
+# $percent = discount %, $sale = sale price, $normal = original price, $store = storefront name.
+games-alert-deal-body = **{ $percent }% off** — now **${ $sale }** (was ${ $normal }) on { $store }.
+games-alert-view-deal = View Deal
+# Shown in the config UI.
+games-desc-deals = Get alerts for notable **game deals** across stores. Choose a channel and click Save to enable alerts.
