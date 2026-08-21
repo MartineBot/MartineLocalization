@@ -232,6 +232,10 @@ games-desc-driver = Get driver update alerts for **{ $name }**. Choose a channel
 games-desc-new-set = Get new card set alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
 # $name will be the anime platform name.
 games-desc-anime-news = Get anime news alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
+# $name = service. Shown in the config UI.
+games-desc-status = Get status & incident alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
+# Shown in the config UI.
+games-desc-deals = Get alerts for notable **game deals** across stores. Choose a channel and click Save to enable alerts.
 
 games-alert-types = Alert Types
 # max.length: 150
@@ -323,59 +327,3 @@ alerts-category-tech = Tech
 alerts-category-tcg = TCG
 alerts-category-anime = Anime
 alerts-category-status = Status
-
-# --- Games alert bodies (framing text; the news content stays in the source language) ---
-# $name = source/game name.
-games-alert-new-set = A new { $name } set has been released!
-# $name = source/game name.
-games-alert-new-set-author = { $name } - New Set
-# $date = formatted release date.
-games-alert-release-date = Release date: { $date }
-# $count = number of cards.
-games-alert-card-count = { $count } cards
-
-# $name = game/source, $type = localized alert type (from games-type-*).
-games-alert-typed-author = { $name } - { $type }
-# $name = "Minecraft", $type = Release/Snapshot (kept verbatim).
-games-alert-mc-author = { $name } - { $type } Patch Notes
-# $name = GPU vendor.
-games-alert-drivers-author = { $name } - Drivers
-# $name = store.
-games-alert-free-game-author = { $name } - Free Game
-# $author = article author name.
-games-alert-author-footer = Author: { $author }
-# max.length: 80
-games-alert-read-more = Read more
-# max.length: 80
-games-alert-store-page = Store Page
-# max.length: 80
-games-alert-view-changelog = View changelog
-# $name = platform, e.g. Crunchyroll. max.length: 80
-games-alert-read-on = Read on { $name }
-# max.length: 80
-games-alert-download = Download
-# $size = file size. max.length: 80
-games-alert-download-sized = Download ({ $size })
-# max.length: 80
-games-alert-download-page = Download page
-# max.length: 80
-games-alert-release-notes = Release notes
-# $name = store. max.length: 80
-games-alert-claim = Claim it for free on { $name }
-
-# $name = service, e.g. Discord.
-games-alert-status-author = { $name } - Status
-games-status-investigating = Investigating
-games-status-identified = Identified
-games-status-monitoring = Monitoring
-games-status-resolved = Resolved
-games-status-postmortem = Post-mortem
-# $name = service. Shown in the config UI.
-games-desc-status = Get status & incident alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
-# Game deals (CheapShark). Shown as the alert author line.
-games-alert-deal-author = Game Deal
-# $percent = discount %, $sale = sale price, $normal = original price, $store = storefront name.
-games-alert-deal-body = **{ $percent }% off** — now **${ $sale }** (was ${ $normal }) on { $store }.
-games-alert-view-deal = View Deal
-# Shown in the config UI.
-games-desc-deals = Get alerts for notable **game deals** across stores. Choose a channel and click Save to enable alerts.

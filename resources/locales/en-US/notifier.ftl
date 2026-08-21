@@ -48,3 +48,73 @@ bsky-reply-msg = { $name } has replied on Bluesky!
 mastodon-default-msg = { $name } has posted on Mastodon!
 mastodon-repost-msg = { $name } has boosted on Mastodon!
 mastodon-reply-msg = { $name } has replied on Mastodon!
+
+# --- Games alert bodies (framing text; the news content stays in the source language) ---
+# $name = source/game name.
+games-alert-new-set = A new { $name } set has been released!
+# $name = source/game name.
+games-alert-new-set-author = { $name } - New Set
+# $date = formatted release date.
+games-alert-release-date = Release date: { $date }
+# $count = number of cards.
+games-alert-card-count = { $count } cards
+
+# $name = game/source, $type = localized alert type (from games-type-*).
+games-alert-typed-author = { $name } - { $type }
+# $name = "Minecraft", $type = Release/Snapshot (kept verbatim).
+games-alert-mc-author = { $name } - { $type } Patch Notes
+# $name = GPU vendor.
+games-alert-drivers-author = { $name } - Drivers
+# $name = store.
+games-alert-free-game-author = { $name } - Free Game
+# $author = article author name.
+games-alert-author-footer = Author: { $author }
+# max.length: 80
+games-alert-read-more = Read more
+# max.length: 80
+games-alert-store-page = Store Page
+# max.length: 80
+games-alert-view-changelog = View changelog
+# $name = platform, e.g. Crunchyroll. max.length: 80
+games-alert-read-on = Read on { $name }
+# max.length: 80
+games-alert-download = Download
+# $size = file size. max.length: 80
+games-alert-download-sized = Download ({ $size })
+# max.length: 80
+games-alert-download-page = Download page
+# max.length: 80
+games-alert-release-notes = Release notes
+# $name = store. max.length: 80
+games-alert-claim = Claim it for free on { $name }
+# The "Free" price label on a free-game alert (shown in bold).
+games-alert-free = Free
+# Joins a free offer to its end date, as "Free until <date>".
+games-alert-until = until
+# Replaces "Free" once the offer has ended (shown in bold).
+games-alert-expired = Expired
+# Cue appended to a free-game alert when the offer is about to end.
+games-alert-ending-soon = ending soon!
+# Footer label before a game's release date, as "Released Nov 5, 2024".
+games-alert-released = Released
+
+# $name = service, e.g. Discord.
+games-alert-status-author = { $name } - Status
+games-status-investigating = Investigating
+games-status-identified = Identified
+games-status-monitoring = Monitoring
+games-status-resolved = Resolved
+games-status-postmortem = Post-mortem
+# Game deals (CheapShark). Shown as the alert author line.
+games-alert-deal-author = Game Deal
+# $percent = discount %, $sale = sale price, $normal = original price, $store = storefront name.
+games-alert-deal-body = **{ $percent }% off** — now **${ $sale }** (was ${ $normal }) on { $store }.
+games-alert-view-deal = View Deal
+
+# Alert type names, used in the games alert author line.
+# Shared with the alerts cog, which defines the same keys (plus -desc) in alerts.ftl.
+games-type-patch-notes = Patch Notes
+games-type-events = Events
+games-type-esports = Esports
+games-type-status = Status
+games-type-news = News
