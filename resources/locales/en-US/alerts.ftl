@@ -362,3 +362,13 @@ games-alert-download-page = Download page
 games-alert-release-notes = Release notes
 # $name = store. max.length: 80
 games-alert-claim = Claim it for free on { $name }
+
+# $name = service, e.g. Discord.
+games-alert-status-author = { $name } - Status
+games-status-investigating = Investigating
+games-status-identified = Identified
+games-status-monitoring = Monitoring
+games-status-resolved = Resolved
+games-status-postmortem = Post-mortem
+# $name = service. Shown in the config UI.
+games-desc-status = Get status & incident alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
