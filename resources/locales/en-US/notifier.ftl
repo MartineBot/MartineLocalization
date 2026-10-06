@@ -53,20 +53,20 @@ mastodon-reply-msg = { $name } has replied on Mastodon!
 # $name = source/game name.
 games-alert-new-set = A new { $name } set has been released!
 # $name = source/game name.
-games-alert-new-set-author = { $name } - New Set
+games-alert-new-set-author = { $name } · New Set
 # $date = formatted release date.
 games-alert-release-date = Release date: { $date }
 # $count = number of cards.
 games-alert-card-count = { $count } cards
 
 # $name = game/source, $type = localized alert type (from games-type-*).
-games-alert-typed-author = { $name } - { $type }
+games-alert-typed-author = { $name } · { $type }
 # $name = "Minecraft", $type = Release/Snapshot (kept verbatim).
-games-alert-mc-author = { $name } - { $type } Patch Notes
+games-alert-mc-author = { $name } · { $type } Patch Notes
 # $name = GPU vendor.
-games-alert-drivers-author = { $name } - Drivers
+games-alert-drivers-author = { $name } · Drivers
 # $name = store.
-games-alert-free-game-author = { $name } - Free Game
+games-alert-free-game-author = { $name } · Free Game
 # $author = article author name.
 games-alert-author-footer = Author: { $author }
 # max.length: 80
@@ -85,6 +85,8 @@ games-alert-download-sized = Download ({ $size })
 games-alert-download-page = Download page
 # max.length: 80
 games-alert-release-notes = Release notes
+# max.length: 80
+games-alert-watch-youtube = Watch on YouTube
 # $name = store. max.length: 80
 games-alert-claim = Claim it for free on { $name }
 # The "Free" price label on a free-game alert (shown in bold).
@@ -99,17 +101,33 @@ games-alert-ending-soon = ending soon!
 games-alert-released = Released
 
 # $name = service, e.g. Discord.
-games-alert-status-author = { $name } - Status
+games-alert-status-author = { $name } · Status
 games-status-investigating = Investigating
 games-status-identified = Identified
 games-status-monitoring = Monitoring
 games-status-resolved = Resolved
 games-status-postmortem = Post-mortem
+# Card footer label before the parts of a service an incident affects.
+games-alert-status-affects = Affects:
+# Card footer label before the time an incident was resolved (a Discord timestamp follows it).
+games-alert-status-resolved-at = Resolved at
+# How long an incident lasted. $duration = one of the games-duration-* strings.
+games-alert-status-lasted = lasted { $duration }
+# Incident durations. $minutes, $hours, $days = whole numbers.
+games-duration-minutes = { $minutes } min
+games-duration-hours = { $hours } h { $minutes } min
+games-duration-days = { $days } d { $hours } h
 # Game deals (CheapShark). Shown as the alert author line.
 games-alert-deal-author = Game Deal
 # $percent = discount %, $sale = sale price, $normal = original price, $store = storefront name.
 games-alert-deal-body = **{ $percent }% off** — now **${ $sale }** (was ${ $normal }) on { $store }.
 games-alert-view-deal = View Deal
+# Fortnite news alerts. $count = how many news tiles are new since the last alert.
+games-alert-fortnite-new = { $count } new in Fortnite news
+# Title of a card listing the whole current Fortnite news, and its button label. max.length: 80
+games-alert-fortnite-news = Fortnite news
+# Footer label before the other Fortnite news tiles still in rotation.
+games-alert-also-showing = Also showing:
 
 # Alert type names, used in the games alert author line.
 # Shared with the alerts cog, which defines the same keys (plus -desc) in alerts.ftl.
