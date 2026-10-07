@@ -206,8 +206,10 @@ alerts_posts_mastodon-parameter-mastodon-handle-or-url-description = The Mastodo
 # max.length: 100
 help-alerts_posts_list = List all post alerts in this server.
 
-games-list-title = Games alerts list
-games-list-none = No games alerts are set up in this server.
+games-list-title = News alerts list
+games-list-none = No news alerts are set up in this server.
+# Games, free games and deals, drivers, TCG, anime and service status alerts share one limit per channel.
+news-max-alerts = You cannot have more than { $count } news alerts in this channel.
 
 games-type-patch-notes = Patch Notes
 games-type-patch-notes-desc = Get notified when a new patch is released.
@@ -270,7 +272,7 @@ games-none-in-channel = There is no { $name } alert in { $channel }.
 games-deleted = Deleted the { $name } alerts in { $channel }.
 
 # max.length: 45
-games-msg-modal = Games alerts message editor
+games-msg-modal = News alerts message editor
 # max.length: 45
 games-msg-label = Message sent with each alert
 # max.length: 100
