@@ -243,6 +243,8 @@ games-alert-types = Alert Types
 # max.length: 150
 games-choose-types = Choose alert types
 games-language = Language
+# The language of a news alert that follows the server's language (set with /language) instead of a fixed one.
+games-language-auto = Server language
 # max.length: 150
 games-choose-language = Choose language
 games-channel = Channel
