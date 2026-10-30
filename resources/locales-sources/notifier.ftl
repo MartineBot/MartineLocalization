@@ -87,6 +87,24 @@ games-alert-download-page = Download page
 games-alert-release-notes = Release notes
 # max.length: 80
 games-alert-watch-youtube = Watch on YouTube
+# max.length: 80
+games-alert-watch-on = Watch on { $name }
+# The kind after an anime platform's name in an alert header, as "Crunchyroll · New Episode".
+games-anime-new-episode = New Episode
+games-anime-new-film = New Film
+# $language = a language's name, e.g. "French".
+games-anime-subtitles = { $language } subtitles
+games-anime-dub = { $language } dub
+games-anime-audio = { $language } audio
+games-anime-subtitles-and-dub = { $language } subtitles and dub
+# $number = an episode's number.
+games-anime-episode = Episode { $number }
+# $season = a season's number, $number = an episode's number.
+games-anime-season-episode = Season { $season }, Episode { $number }
+# $first, $last = episode numbers.
+games-anime-episodes-range = Episodes { $first } to { $last }
+# $count = how many episodes, always 2 or more.
+games-anime-episodes-count = { $count } new episodes
 # $name = store. max.length: 80
 games-alert-claim = Claim it for free on { $name }
 # The "Free" price label on a free-game alert (shown in bold).
