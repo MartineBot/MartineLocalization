@@ -233,7 +233,9 @@ games-desc-driver = Get driver update alerts for **{ $name }**. Choose a channel
 # $name will be the card game name.
 games-desc-new-set = Get new card set alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
 # $name will be the anime platform name.
-games-desc-anime-news = Get anime news alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
+games-desc-anime-episodes = Get an alert for each new episode on **{ $name }**, in your server's language. Choose a channel and click Save to enable alerts.
+# $name will be the anime platform name (ADN, which only has its French catalogue here).
+games-desc-anime-episodes-french = Get an alert for each new episode on **{ $name }**, from its French catalogue. Choose a channel and click Save to enable alerts.
 # $name = service. Shown in the config UI.
 games-desc-status = Get status & incident alerts for **{ $name }**. Choose a channel and click Save to enable alerts.
 # Shown in the config UI.
