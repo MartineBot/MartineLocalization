@@ -75,8 +75,6 @@ games-alert-read-more = Read more
 games-alert-store-page = Store Page
 # max.length: 80
 games-alert-view-changelog = View changelog
-# $name = platform, e.g. Crunchyroll. max.length: 80
-games-alert-read-on = Read on { $name }
 # max.length: 80
 games-alert-download = Download
 # $size = file size. max.length: 80
