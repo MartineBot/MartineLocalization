@@ -71,6 +71,7 @@ auto-setup-description =
     - Les images sont envoyées toutes les 5 minutes, par défaut. Utilise le bouton "Modifier le délai" pour le mettre à jour.
 auto-setup-current = Paramètres actuels :
 auto-setup-enabled = **Activé :** { $enabled }
+auto-setup-paused = Paused on the dashboard
 auto-setup-delay = **Délai :** { $delay }
 auto-setup-amount = **Quantité :** { $amount }
 auto-setup-categories = Catégories activées :
@@ -83,6 +84,8 @@ auto-setup-clear-categories-btn = Effacer les catégories sélectionnées
 auto-setup-delay-btn = Modifier le délai
 auto-setup-amount-btn = Modifier la quantité d'images
 auto-setup-status-btn = Statut dans ce serveur
+# max.length: 80
+auto-setup-dashboard-btn = Modifier dans le tableau de bord
 # max.length: 150
 auto-setup-select-placeholder = Sélectionner les catégories
 # max.length: 80
@@ -104,6 +107,7 @@ auto-setup-max-webhooks = Nombre maximum de webhooks atteint dans ce salon. Supp
 auto-setup-enabled-success = Autoporn activé dans { $channel }.
 auto-setup-enabled-tip = Par défaut, les images sont envoyées toutes les 5 minutes. Utilise le bouton "Modifier le délai" pour le mettre à jour.
 auto-setup-disabled = Autoporn désactivé dans { $channel }.
+auto-setup-disabled-webhook-kept = I couldn't delete my autoporn webhook here. You can delete it in this channel's settings, under Integrations.
 auto-setup-delay-no-premium = Le délai pour l'autoporn ne peut être modifié que pour les serveurs de niveau `Premium Server Silver` (ou supérieur) ! Consulte nos niveaux Premium ici : { $premium_url }
 auto-setup-amount-no-premium = La quantité d'images pour l'autoporn ne peut être modifié que pour les serveurs de niveau `Premium Server Silver` (ou supérieur) ! Consulte nos niveaux Premium ici : { $premium_url }
 auto-status-title = Statut de l'autoporn dans { $guild }
@@ -113,6 +117,12 @@ auto-status-categories =
     { $count ->
         [one] **Catégorie :** { $categories }
        *[other] **Catégories :** { $categories }
+    }
+# $count will be the number of channels left out of the status.
+auto-status-more =
+    { $count ->
+        [one] { $count } more channel is not shown.
+       *[other] { $count } more channels are not shown.
     }
 # max.length: 80
 auto-status-getback-btn = Retour à la configuration
@@ -157,26 +167,26 @@ auto-cleanup-msg =
     { $premium_url }
 # Favorites
 # max.length: 80
-command-favorite-btn = Favorite
+command-favorite-btn = Favori
 favorite-added =
-    Image added to your favorites! { $emoji }
-    Use { $cmd_mention } to browse all your favorites.
-favorite-already-exists = This image is already in your favorites!
-favorite-removed = Image removed from your favorites.
+    Image ajoutée à vos favoris ! { $emoji }
+    Utilisez { $cmd_mention } pour parcourir tous vos favoris.
+favorite-already-exists = Cette image figure déjà dans vos favoris !
+favorite-removed = Image retirée de vos favoris.
 favorite-limit-reached =
-    You've reached the maximum number of favorites ({ $limit })! Remove some to add more.
-    Get Premium for unlimited favorites: { $premium_url }
+    Vous avez atteint le nombre maximal de favoris ({ $limit }) ! Supprimez-en pour en ajouter d'autres.
+    Passez à la version Premium pour profiter d'un nombre illimité de favoris : { $premium_url }
 # max.length: 45
-favorite-modal-title = Favorite an image
+favorite-modal-title = Ajouter une image à vos favoris
 # max.length: 45
-favorite-modal-label = Image number
+favorite-modal-label = Numéro de l'image
 # max.length: 100
-favorite-modal-placeholder = The image number to favorite (e.g. 1, 2, 3)...
-favorite-modal-invalid = Sorry, but this is not a valid image number!
+favorite-modal-placeholder = Le numéro de l'image à ajouter aux favoris (par ex. 1, 2, 3)...
+favorite-modal-invalid = Désolé, mais ce n'est pas un nombre d'image valide !
 # Likes / Dislikes
 like-added =
-    You liked this image! { $emoji }
-    Use { $cmd_mention } to browse your liked images or { $leaderboard_cmd_mention } to see the top voted images.
+    Vous avez aimé cette image ! { $emoji }
+    Utilisez { $cmd_mention } pour parcourir vos images aimées ou { $leaderboard_cmd_mention } pour voir les images les plus votées.
 like-removed = You removed your like.
 like-changed-to-like =
     You changed your vote to a like! { $emoji }
@@ -193,10 +203,10 @@ like-modal-title = Like an image
 # max.length: 45
 dislike-modal-title = Dislike an image
 # max.length: 45
-vote-modal-label = Image number
+vote-modal-label = Numéro de l'image
 # max.length: 100
 vote-modal-placeholder = The image number to vote on (e.g. 1, 2, 3)...
-vote-modal-invalid = Sorry, but this is not a valid image number!
+vote-modal-invalid = Désolé, mais ce n'est pas un nombre d'image valide !
 # Favorites command
 # max.length: 100
 help-favorites = View and manage your saved favorite NSFW images.
@@ -214,7 +224,7 @@ favorites-title-collage = Your Favorites (page { $page }/{ $total_pages }, { $co
 # max.length: 45
 favorites-remove-modal-title = Remove a favorite
 # max.length: 45
-favorites-remove-modal-label = Image number
+favorites-remove-modal-label = Numéro de l'image
 # max.length: 100
 favorites-remove-modal-placeholder = Which image to remove? (1-{ $max })
 favorites-remove-modal-invalid = Please enter a valid number between 1 and { $max }.

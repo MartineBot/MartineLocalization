@@ -11,7 +11,7 @@ streams-desc =
     - For the message you can use the following placeholders: { "{" }streamer{ "}" } = the streamer name - { "{" }everyone{ "}" } = @everyone ping - { "{" }here{ "}" } = @here ping
     - If you want to delete the alert you can use the same command, and click on the "Disable" button.
     - By default the alerts will auto-refresh every 15 minutes, you can disable this by clicking on the "Disable message auto-refresh" button.
-    - You can change what happens when the stream ends by clicking on the "Change streams end behavior" button. You can either edit the message with some informations about the stream, or send a new message, or delete the message.
+    - You can change what happens when the stream ends by clicking on the "Change streams end behavior" button. You can either edit the message with some information about the stream, or send a new message, or delete the message.
 streams-message = Повідомлення
 streams-autorefresh = Автооновлення
 streams-endbehavior = Поведінка завершення
@@ -19,6 +19,12 @@ streams-endbehavior = Поведінка завершення
 streams-count = Сповіщення про трансляції { $source } на сервері
 # $source will be the source of the stream alert.
 streams-none = Немає сповіщень про етери { $source } на цьому сервері.
+# $count will be the number of alerts left out of a cut list.
+alerts-list-more =
+    { $count ->
+        [one] …and { $count } more
+       *[other] …and { $count } more
+    }
 streams-disable-autorefresh = Disable message auto-refresh
 streams-enable-autorefresh = Enable message auto-refresh
 # max.length: 80

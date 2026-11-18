@@ -1,132 +1,132 @@
 yes = Oui
 no = Non
 # /help command
-shelp-title = Martine - App commands list
-shelp-desc = Here is the list of the available app commands on Martine.
-shelp-nocategory = No category
-shelp-context-cmds = Context menu commands:
-shelp-context-cmds-desc = These commands are available when right clicking/holding a user or a message.
-shelp-user-cmds = User commands:
-slash-help-msg-cmds = Message commands:
-slash-help-extra-links = Extra links:
+shelp-title = Martine - Liste des commandes de l'application
+shelp-desc = Voici la liste des commandes disponible de Martine.
+shelp-nocategory = Aucune catégorie
+shelp-context-cmds = Menu des commandes :
+shelp-context-cmds-desc = Ces commandes sont uniquement disponibles lorsque vous rester appuyer/clique droit sur un utilisateur ou un message.
+shelp-user-cmds = Commandes utilisateurs :
+slash-help-msg-cmds = Commande pour les messages :
+slash-help-extra-links = Liens supplémentaire :
 # Suggestions form modal
 # max.length: 45
-mart-sugg-form = Martine suggestions form
+mart-sugg-form = Formulaire de suggestions de Martine
 # max.length: 45
-mart-sugg-short = Short description
+mart-sugg-short = Courte description
 # max.length: 100
-mart-sugg-short-placeholder = A brief description of your suggestion...
+mart-sugg-short-placeholder = Brève description de votre suggestion...
 # max.length: 45
-mart-sugg-long = Long description
+mart-sugg-long = Longue description
 # max.length: 100
-mart-sugg-long-placeholder = Explain in details what your suggestion consists of...
-mart-sugg-fail = Oops! Failed to process your suggestion. Please try again later.
-mart-sugg-thanks = Thank you for your suggestion!
-mart-sugg-note = Note: You won't be able to send a new suggestion for 30 minutes.
+mart-sugg-long-placeholder = Expliquez en détail en quoi consiste votre suggestion...
+mart-sugg-fail = Oups ! Impossible de traiter votre suggestion. Veuillez réessayer plus tard.
+mart-sugg-thanks = Merci pour votre suggestion!
+mart-sugg-note = Note : vous ne pourrez plus envoyez aucune suggestion pendant 30 minutes.
 # serverinfo command
 # max.length: 100
-help-serverinfo = Shows information about the server, members badges, and assets.
-si-members-field = Members:
-si-members-connected = Members connected:
-si-humans = Humans:
-si-bots = Bots:
-si-members-vcs = Members in voice channels:
-si-general-field = General:
-si-rules-chan = Rules channel:
-si-owner = Owner:
-si-verif-lvl = Verif. level:
-si-channels = Channels:
-si-afk = AFK channel:
-si-emojis = Emojis:
-si-emojis-static = Static
-si-emojis-animated = Animated
-si-emojis-disabled = Disabled
-si-stickers = Stickers:
-si-roles = Roles:
-si-upload-limit = Upload limit:
-si-audio-bitrate-max = Audio bitrate max:
-si-is-martine-premium = Premium:
-si-server-banner = Server banner
-si-inv-bg = Server invite background
-si-features-field = Features:
-si-boosts-status = Boost status:
-si-last-boost = Last boost:
-si-maxboostreached = Max boost level reached!
-si-boosts-for-next-lvl = boosts for level
-si-bot-join-date = joined this server on
-si-server-id = Server ID
-si-shard-id = Bot shard ID
-si-users-badges = Users badges in
+help-serverinfo = Montre des informations à propos du serveur, des badges de membre et des ressources.
+si-members-field = Membres :
+si-members-connected = Membres connectés :
+si-humans = Humains :
+si-bots = Bots :
+si-members-vcs = Membres en vocales :
+si-general-field = Général :
+si-rules-chan = Salon des règles :
+si-owner = Propriétaire :
+si-verif-lvl = Vérification du niveau :
+si-channels = Salons :
+si-afk = Salon AFK :
+si-emojis = Émojis :
+si-emojis-static = Statique
+si-emojis-animated = Animée
+si-emojis-disabled = Désactiver
+si-stickers = Stickers :
+si-roles = Roles :
+si-upload-limit = Limite d'upload :
+si-audio-bitrate-max = Débit audio maximal :
+si-is-martine-premium = Premium :
+si-server-banner = Bannière du serveur
+si-inv-bg = Arrière-plan de l'invitation du serveur
+si-features-field = Fonctionnalités :
+si-boosts-status = Statue des boosts :
+si-last-boost = Dernier boost :
+si-maxboostreached = Niveaux de boost le plus élevés atteint !
+si-boosts-for-next-lvl = boost pour le prochain niveau
+si-bot-join-date = a rejoint le serveur le
+si-server-id = ID du serveur
+si-shard-id = Identifiant shard du bot
+si-users-badges = Badges des utilisateur dans
 # max.length: 80
-si-si-btn = Server info
+si-si-btn = Info du serveur
 # max.length: 80
-si-badges-btn = View members badges
+si-badges-btn = Voir badges des membres
 # max.length: 80
-si-assets-btn = View server assets
-si-icon = Icon
+si-assets-btn = Afficher les ressources du serveur
+si-icon = Icone
 # max.length: 80
-si-banner-btn = Banner
+si-banner-btn = Bannière
 # max.length: 80
-si-invite-bg-btn = Invite Background
+si-invite-bg-btn = Arrière-plan d'invitation
 # max.length: 80
-si-back-si-btn = Get back to server info
+si-back-si-btn = Revenir aux informations du serveur
 # userinfo command
 # max.length: 100
-help-userinfo = Shows information about a user.
-ui-app-info = Application Information
+help-userinfo = Afficher des informations sur un utilisateur.
+ui-app-info = Information de l'application
 ui-app-tags = Tags
-ui-app-tags-empty = Empty
-ui-app-flags = Application flags
-ui-app-presence = Presence Intent
-ui-app-members = Server Members Intent
-ui-app-msg = Message Content Intent
-ui-app-misc = Misc
-ui-app-guildcount = Approximate servers count
-ui-app-public = Public
-ui-app-slug = Slug
-ui-app-tos = Terms of Service
-ui-app-privacy = Privacy Policy
-ui-app-add = Add to Server
-ui-created-on = Created:
+ui-app-tags-empty = Vide
+ui-app-flags = Indicateurs d'application
+ui-app-presence = Intention de présence
+ui-app-members = Intention des membres du serveur
+ui-app-msg = Intention du contenu du message
+ui-app-misc = Divers
+ui-app-guildcount = Nombre approximatif de serveurs
+ui-app-public = Publique
+ui-app-slug = Identifiant d'Url
+ui-app-tos = Conditions d'utilisation
+ui-app-privacy = Politique de Confidentialité
+ui-app-add = Ajouter au serveur
+ui-created-on = Créé le :
 ui-badges = Badges
-ui-id = User ID:
-ui-userinfo-field = User info
+ui-id = Identifiant de l'Utilisateur :
+ui-userinfo-field = Info utilisateur
 ui-mention = Mention
-ui-activities = Activities
-ui-member = Member info
-ui-member-joined = Joined:
-ui-in-channel = channel:
-ui-booster-since = Booster since:
-ui-member-nick = Nickname:
-ui-customstatus-emojiandname = Custom status: { $emoji } { $name }
-ui-customstatus-emoji = Custom status: { $emoji }
-ui-customstatus-name = Custom status: { $name }
-ui-playing = Playing { $name }
-ui-streaming = Streaming { $name }
-ui-listening = Listening to { $name }
-ui-watching = Watching { $name }
-ui-competing = Competing in { $name }
-ui-roles = Roles
-ui-member = Member
-ui-select-assets = View user's avatar or banner...
-ui-select-banner = Banner
+ui-activities = Activités
+ui-member = Info Membres
+ui-member-joined = Inscrit:
+ui-in-channel = chaîne:
+ui-booster-since = Booster depuis :
+ui-member-nick = Surnom :
+ui-customstatus-emojiandname = Statut personnalisé : { $emoji } { $name }
+ui-customstatus-emoji = Statut personnalisé : { $emoji }
+ui-customstatus-name = Statut personnalisé : { $name }
+ui-playing = Joue à { $name}
+ui-streaming = En streaming { $name }
+ui-listening = Je suis en train d'écouter { $name }
+ui-watching = En train de regarder { $name }
+ui-competing = Compétition sur { $name}
+ui-roles = Rôles
+ui-member = Membre
+ui-select-assets = Afficher l'avatar ou la bannière de l'utilisateur...
+ui-select-banner = Bannière
 ui-select-avatar = Avatar
-ui-select-server-avatar = Server avatar
-ui-no-banner = No banner set.
-ui-user-avatar = { $user } user avatar
-ui-server-avatar = { $user } server avatar
-ui-no-server-avatar = No server avatar set.
+ui-select-server-avatar = L'avatar du serveur
+ui-no-banner = Aucune bannière définie.
+ui-user-avatar = { $user } avatar de l'utilisateur
+ui-server-avatar = { $user } avatar du serveur
+ui-no-server-avatar = Aucun avatar du serveur défini.
 # max.length: 80
-ui-back-btn = Get back to user info
+ui-back-btn = Revenir aux informations de l'utilisateur
 # max.length: 80
-ui-perms-btn = View member permissions
+ui-perms-btn = Voir les permissions du membre
 # channelinfo command
 # max.length: 100
-help-channelinfo = Shows information about a channel. Default to current.
-ci-created = Created on
-ci-no-topic = No topic.
-ci-position = Position
-ci-members = Members
+help-channelinfo = Affiche des informations sur une chaîne. Par défaut : la chaîne actuelle.
+ci-created = Créé le
+ci-no-topic = Aucun sujet.
+ci-position = Poste
+ci-members = Participants
 ci-slowmode = Slowmode
 ci-webhooks = Webhooks
 ci-threads = Threads
@@ -147,10 +147,10 @@ ci-id = Channel ID:
 # roleinfo command
 # max.length: 100
 help-roleinfo = Shows information about a role.
-ri-created = Created on
-ri-members = Members
+ri-created = Créé le
+ri-members = Participants
 ri-colour = Colour
-ri-position = Position
+ri-position = Poste
 ri-hoisted = Hoisted
 ri-managed = Managed
 ri-mentionnable = Mentionnable
@@ -162,19 +162,19 @@ em-react = React to this message with the emoji of your choice
 em-cancelled = Cancelled
 em-unicode-char = Unicode character
 em-unicode-category = Unicode category
-em-animated = Animated
+em-animated = Animée
 em-created = Created at
 em-required = required
 em-managed = Managed
 em-server = Server
-em-roles = Roles
+em-roles = Rôles
 em-custom = Custom emoji
 em-id = Emoji ID
 # stickerinfo command
 # max.length: 100
 help-stickerinfo = Shows information about a sticker.
 sti-nothing = There's no sticker on this message.
-sti-failed = Failed to get informations about this sticker.
+sti-failed = Failed to get information about this sticker.
 sti-no-desc = No description
 sti-type = Type
 sti-server = Server sticker
@@ -193,30 +193,30 @@ donate-patreon = Per-month donation, become a Patron to get some awesome perks f
 # max.length: 100
 help-ping = Shows the latency estimation of the bot (for the current cluster).
 # max.length: 100
-help-martine = Get all informations about Martine.
+help-martine = Get all the information about Martine.
 # max.length: 100
 help-info = Get info of multiple things on Discord.
 # max.length: 100
-help-info_user = Shows information about a user.
+help-info_user = Afficher des informations sur un utilisateur.
 # max.length: 100
-info_user-parameter-user-description = The user you want information about.
+info_user-parameter-user-description = L'utilisateur sur lequel vous voulez des informations.
 # max.length: 100
-help-info_server = Shows information about the server, members badges, and assets.
+help-info_server = Montre des informations à propos du serveur, des badges de membre et des ressources.
 # max.length: 100
-help-info_channel = Shows information about a channel. Default to current.
+help-info_channel = Affiche des informations sur une chaîne. Par défaut : la chaîne actuelle.
 # max.length: 100
-info_channel-parameter-channel-description = The channel you want information about.
+info_channel-parameter-channel-description = La chaîne sur laquelle vous souhaitez obtenir des informations.
 # max.length: 100
 help-info_role = Shows information about a role.
 # max.length: 100
-info_role-parameter-role-description = The role you want information about.
+info_role-parameter-role-description = Le rôle sur lequel vous voulez des informations.
 # max.length: 100
-help-info_emoji = Shows information about a emoji.
+help-info_emoji = Shows information about an emoji.
 # max.length: 100
-info_emoji-parameter-emoji-description = The emoji you want information about.
+info_emoji-parameter-emoji-description = L'émoji sur lequel vous voulez des informations.
 # max.length: 100
-help-info_bot_clusters = Shows clusters stats.
+help-info_bot_clusters = Affiche les statistiques des clusters.
 # max.length: 100
-help-info_bot_currentcluster = Shows infos about the current cluster.
+help-info_bot_currentcluster = Affiche des informations sur le cluster actuel.
 # max.length: 100
 help-help = Get the list of commands and important links.
