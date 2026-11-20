@@ -215,9 +215,9 @@ help-alerts_posts_list = List all post alerts in this server.
 games-list-title = News alerts list
 games-list-none = No news alerts are set up in this server.
 # Games, free games and deals, drivers, TCG, anime and service status alerts share one limit per server, counted in cards.
-news-max-alerts = You cannot have more than { $count } News alerts per server.
+news-max-alerts = You cannot have more than { $count } news alerts per server.
 # $source the source's name, $language the language's name.
-news-same-source-language = This channel already gets { $source } in { $language }, the server's language.
+news-same-source-language = This channel already gets { $source } in { $language }, the server's language. Edit it on the dashboard.
 
 games-type-patch-notes = Patch Notes
 games-type-patch-notes-desc = Get notified when a new patch is released.
