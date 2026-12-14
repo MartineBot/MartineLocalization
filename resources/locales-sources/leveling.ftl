@@ -191,7 +191,7 @@ lvlconvert-embed-title = `{ $server_name }` leveler data migration - { $bot_name
 lvlconvert-embed-description = Found { $members_count } members with levels data to migrate.
 lvlconvert-embed-serversettings = Server settings
 lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
-    **Exp per message:** { $exp_per_message }
+    { "**" }Exp per message:** { $exp_per_message }
 
 lvlconvert-embed-roles = Roles rewards
 lvlconvert-embed-roles-none = No roles rewards set.
