@@ -15,3 +15,5 @@ premium-end-notice-over-limit = { $count ->
 premium-end-owner-title = Premium ended on { $server }
 # $link is the Premium page.
 premium-end-owner-body = Alerts over the free limit are paused (the oldest keep posting), Martine is back to her own avatar, banner and bio, and Leveling's spam guard uses its defaults. No alert was deleted. Whoever pledged can renew, or you can see the plans: { $link }
+# Sent instead of premium-end-owner-body when the Premium that Martine's team gave the server reaches its end date. $link is the Premium page.
+premium-end-owner-body-grant = Alerts over the free limit are paused (the oldest keep posting), Martine is back to her own avatar, banner and bio, and Leveling's spam guard uses its defaults. No alert was deleted. The Premium Martine's team gave this server has reached its end date. You can see the plans: { $link }
