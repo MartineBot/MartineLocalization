@@ -153,9 +153,8 @@ lvlconvert-fetch-failed = Beim Versuch, Daten von { $bot_name } abzurufen, ist l
 lvlconvert-embed-title = { $server_name }` Leveler Datenmigration - { $bot_name }
 lvlconvert-embed-description = { $members_count } Mitglieder mit zu migrierenden Leveldaten gefunden.
 lvlconvert-embed-serversettings = Servereinstellungen
-lvlconvert-embed-serversettings-exp = **Erfahrungspunkt Rate:** { $exp_rate }
-    **Exp per message:** { $exp_per_message }
-
+lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
+    { "**" }Exp per message:** { $exp_per_message }
 lvlconvert-embed-roles = Rollen Belohnungen
 lvlconvert-embed-roles-none = Keine Rollenbelohnungen festgelegt.
 # max.length: 45

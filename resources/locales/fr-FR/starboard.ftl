@@ -205,11 +205,11 @@ sb-stats-field-overview = Vue d'ensemble
 # $threshold is the star threshold number
 # $total_starred is the total starred messages count
 # $total_reactions is the total star reactions count
-sb-stats-overview = **Statut :** { $status }
-    **Channel:** { $channel }
-    **Emoji:** { $emoji } • **Threshold:** { $threshold }
-    **Total Starred Messages:** { $total_starred }
-    **Total Star Reactions:** { $total_reactions }
+sb-stats-overview = **Status:** { $status }
+    { "**" }Channel:** { $channel }
+    { "**" }Emoji:** { $emoji } • **Threshold:** { $threshold }
+    { "**" }Total Starred Messages:** { $total_starred }
+    { "**" }Total Star Reactions:** { $total_reactions }
 sb-stats-not-configured = **État :** Non configuré
     Utilisez la commande `/starboardset setup` pour créer un Starboard.
 sb-stats-channel-unknown = Inconnu
@@ -225,9 +225,9 @@ sb-userstats-field-overview = Vue d'ensemble
 # $stars_given is the number of stars the user has given
 # $stars_received is the number of stars received
 # $messages_on_starboard is the number of messages on the starboard
-sb-userstats-overview = **Étoiles données :** { $stars_given}
-    **Stars Received:** { $stars_received }
-    **Messages on Starboard:** { $messages_on_starboard }
+sb-userstats-overview = **Stars Given:** { $stars_given }
+    { "**" }Stars Received:** { $stars_received }
+    { "**" }Messages on Starboard:** { $messages_on_starboard }
 sb-userstats-field-rankings = Classement du Serveur
 # $rank is the rank number
 sb-userstats-rank-given = **Étoiles données:** #{ $rank }
@@ -282,13 +282,14 @@ sb-setup-btn-dashboard = Configurer le tableau de bord
 sb-reset-no-setup = Aucun serveur « Starboard » n'est configuré pour ce serveur.
 sb-reset-title = { "⚠️" } Réinitialiser Starboard ?
 sb-reset-description =
-    Êtes-vous sûr de vouloir réinitialiser Starboard ?
+    Are you sure you want to reset the starboard?
     
-    Cette opération supprimera définitivement :
-    • Tous les paramètres de Starboard
-    • Tous les messages marqués d'une étoile
-    • Toutes les données de suivi des réactions
-    **This action cannot be undone.**
+    This will permanently delete:
+    • All starboard settings
+    • All starred message records
+    • All reaction tracking data
+    
+    { "**" }This action cannot be undone.**
 sb-reset-cancelled = La réinitialisation a été annulée.
 sb-reset-success = { "✅" } Starboard a été réinitialisé. Utilisez la commande `/starboardset setup` pour en créer un nouveau.
 
@@ -438,10 +439,10 @@ sb-message-unpinned = Message détaché du Starboard.
 sb-message-frozen = Le message est bloqué à **{ $star_count }** étoiles. Le nombre d'étoiles ne changera plus.
 sb-message-unfrozen = Message débloqué. Le nombre d'étoiles peut maintenant changer à nouveau.
 # $old_count is the old star count, $new_count is the new star count
-sb-message-recounted = Étoiles comptées pour le message.
-    **Before:** { $old_count } { "⭐" }
-    **After:** { $new_count } { "⭐" }
-
+sb-message-recounted =
+    Recounted stars for message.
+    { "**" }Before:** { $old_count } { "⭐" }
+    { "**" }After:** { $new_count } { "⭐" }
 
 # ==========================================
 # Milestone Settings
@@ -574,8 +575,10 @@ sb-tier-stars = { $count }** Étoiles
 # $emoji is the tier emoji, $tier is the tier name
 sb-milestone-embed-title = { $emoji } Étape Importante : { $tier } !
 # $star_count is the current star count, $preview is a message content preview
-sb-milestone-embed-description = Un message a atteint **{ $star_count }** étoiles !
-    **Preview:**
+sb-milestone-embed-description =
+    A message has reached **{ $star_count }** stars!
+    
+    { "**" }Preview:**
     { $preview }
 sb-milestone-embed-field-stars = { "⭐" } Nombre d'étoiles
 # $star_count is the current star count
@@ -594,8 +597,10 @@ sb-milestone-embed-footer = { "🎉" } { $milestone } étape importante
 # $emoji is the tier emoji, $milestone is the milestone number
 sb-milestone-dm-title = { $emoji } Votre message a obtenu { $milestone } étoiles !
 # $guild is the server name, $star_count is the current star count, $tier is the tier name, $preview is a message content preview
-sb-milestone-dm-description = Félicitations ! Votre message publié sur **{ $guild }** a recueilli **{ $star_count }** étoiles et a franchi le cap des **{ $tier }** !
-    **Your message:**
+sb-milestone-dm-description =
+    Congratulations! Your message in **{ $guild }** reached **{ $star_count }** stars and achieved the **{ $tier }** milestone!
+    
+    { "**" }Your message:**
     { $preview }
 sb-milestone-dm-field-jump = Afficher le message
 # $url is the message jump URL

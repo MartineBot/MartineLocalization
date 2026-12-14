@@ -205,11 +205,11 @@ sb-stats-field-overview = ภาพรวม
 # $threshold is the star threshold number
 # $total_starred is the total starred messages count
 # $total_reactions is the total star reactions count
-sb-stats-overview = **สถานะ:** { $status }
-    **Channel:** { $channel }
-    **Emoji:** { $emoji } • **Threshold:** { $threshold }
-    **Total Starred Messages:** { $total_starred }
-    **Total Star Reactions:** { $total_reactions }
+sb-stats-overview = **Status:** { $status }
+    { "**" }Channel:** { $channel }
+    { "**" }Emoji:** { $emoji } • **Threshold:** { $threshold }
+    { "**" }Total Starred Messages:** { $total_starred }
+    { "**" }Total Star Reactions:** { $total_reactions }
 sb-stats-not-configured = **สถานะ:** ยังไม่ได้ตั้งค่า
     พิมพ์ /starboardset setup เพื่อเริ่มสร้างบอร์ดดาวเด่น
 sb-stats-channel-unknown = ไม่ทราบ / ไม่ระบุ
@@ -225,9 +225,9 @@ sb-userstats-field-overview = ภาพรวม
 # $stars_given is the number of stars the user has given
 # $stars_received is the number of stars received
 # $messages_on_starboard is the number of messages on the starboard
-sb-userstats-overview = **ดาวที่กดให้:** { $stars_given }
-    **Stars Received:** { $stars_received }
-    **Messages on Starboard:** { $messages_on_starboard }
+sb-userstats-overview = **Stars Given:** { $stars_given }
+    { "**" }Stars Received:** { $stars_received }
+    { "**" }Messages on Starboard:** { $messages_on_starboard }
 sb-userstats-field-rankings = อันดับภายในเซิร์ฟเวอร์
 # $rank is the rank number
 sb-userstats-rank-given = **อันดับการกดให้ดาว:** #{ $rank }
@@ -282,13 +282,14 @@ sb-setup-btn-dashboard = ตั้งค่าบนแดชบอร์ด
 sb-reset-no-setup = ยังไม่มีการตั้งค่าบอร์ดดาวเด่นสำหรับเซิร์ฟเวอร์นี้
 sb-reset-title = { "⚠️" } รีเซ็ตบอร์ดดาวเด่นหรือไม่?
 sb-reset-description =
-    คุณแน่ใจหรือไม่ว่าต้องการรีเซ็ตบอร์ดดาวเด่น?
+    Are you sure you want to reset the starboard?
     
-    การทำรายการนี้จะลบข้อมูลต่อไปนี้อย่างถาวร:
-    • การตั้งค่าบอร์ดดาวเด่นทั้งหมด
-    • บันทึกข้อความติดดาวทั้งหมด
-    • ข้อมูลการติดตามรีแอ็กชันทั้งหมด
-    **This action cannot be undone.**
+    This will permanently delete:
+    • All starboard settings
+    • All starred message records
+    • All reaction tracking data
+    
+    { "**" }This action cannot be undone.**
 sb-reset-cancelled = ยกเลิกการรีเซ็ตเรียบร้อยแล้ว
 sb-reset-success = { "✅" } รีเซ็ตบอร์ดดาวเด่นเรียบร้อยแล้ว พิมพ์ /starboardset setup เพื่อสร้างขึ้นใหม่
 
@@ -438,10 +439,10 @@ sb-message-unpinned = ถอนการปักหมุดข้อควา�
 sb-message-frozen = แช่แข็งข้อความไว้ที่ { $star_count } ดาวเรียบร้อยแล้ว จำนวนดาวจะไม่เปลี่ยนแปลงอีกต่อไป
 sb-message-unfrozen = ยกเลิกการแช่แข็งข้อความแล้ว จำนวนดาวสามารถเปลี่ยนแปลงได้ตามปกติ
 # $old_count is the old star count, $new_count is the new star count
-sb-message-recounted = นับจำนวนดาวของข้อความใหม่เรียบร้อยแล้ว
-    **Before:** { $old_count } { "⭐" }
-    **After:** { $new_count } { "⭐" }
-
+sb-message-recounted =
+    Recounted stars for message.
+    { "**" }Before:** { $old_count } { "⭐" }
+    { "**" }After:** { $new_count } { "⭐" }
 
 # ==========================================
 # Milestone Settings
@@ -574,8 +575,10 @@ sb-tier-stars = { $count } ดาว
 # $emoji is the tier emoji, $tier is the tier name
 sb-milestone-embed-title = { $emoji } บรรลุความสำเร็จระดับ: { $tier }!
 # $star_count is the current star count, $preview is a message content preview
-sb-milestone-embed-description = มีข้อความได้รับดาวถึง { $star_count } ดาวแล้ว!
-    **Preview:**
+sb-milestone-embed-description =
+    A message has reached **{ $star_count }** stars!
+    
+    { "**" }Preview:**
     { $preview }
 sb-milestone-embed-field-stars = { "⭐" } จำนวนดาว
 # $star_count is the current star count
@@ -594,8 +597,10 @@ sb-milestone-embed-footer = { "🎉" } หมุดหมายความส�
 # $emoji is the tier emoji, $milestone is the milestone number
 sb-milestone-dm-title = { $emoji } ข้อความของคุณได้รับดาวถึง { $milestone } ดาวแล้ว!
 # $guild is the server name, $star_count is the current star count, $tier is the tier name, $preview is a message content preview
-sb-milestone-dm-description = ขอแสดงความยินดีด้วย! ข้อความของคุณในเซิร์ฟเวอร์ { $guild } มียอดดาวถึง { $star_count } ดาว และบรรลุความสำเร็จระดับ { $tier } เรียบร้อยแล้ว!
-    **Your message:**
+sb-milestone-dm-description =
+    Congratulations! Your message in **{ $guild }** reached **{ $star_count }** stars and achieved the **{ $tier }** milestone!
+    
+    { "**" }Your message:**
     { $preview }
 sb-milestone-dm-field-jump = ดูข้อความ
 # $url is the message jump URL

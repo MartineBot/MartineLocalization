@@ -206,10 +206,10 @@ sb-stats-field-overview = Overview
 # $total_starred is the total starred messages count
 # $total_reactions is the total star reactions count
 sb-stats-overview = **Status:** { $status }
-    **Channel:** { $channel }
-    **Emoji:** { $emoji } • **Threshold:** { $threshold }
-    **Total Starred Messages:** { $total_starred }
-    **Total Star Reactions:** { $total_reactions }
+    { "**" }Channel:** { $channel }
+    { "**" }Emoji:** { $emoji } • **Threshold:** { $threshold }
+    { "**" }Total Starred Messages:** { $total_starred }
+    { "**" }Total Star Reactions:** { $total_reactions }
 sb-stats-not-configured = **Status:** Not configured
     Use `/starboardset setup` to create a starboard.
 sb-stats-channel-unknown = Unbekannt
@@ -226,8 +226,8 @@ sb-userstats-field-overview = Overview
 # $stars_received is the number of stars received
 # $messages_on_starboard is the number of messages on the starboard
 sb-userstats-overview = **Stars Given:** { $stars_given }
-    **Stars Received:** { $stars_received }
-    **Messages on Starboard:** { $messages_on_starboard }
+    { "**" }Stars Received:** { $stars_received }
+    { "**" }Messages on Starboard:** { $messages_on_starboard }
 sb-userstats-field-rankings = Server Rankings
 # $rank is the rank number
 sb-userstats-rank-given = **Stars Given:** #{ $rank }
@@ -288,7 +288,8 @@ sb-reset-description =
     • All starboard settings
     • All starred message records
     • All reaction tracking data
-    **This action cannot be undone.**
+    
+    { "**" }This action cannot be undone.**
 sb-reset-cancelled = Reset cancelled.
 sb-reset-success = { "✅" } Starboard has been reset. Use `/starboardset setup` to create a new one.
 
@@ -438,10 +439,10 @@ sb-message-unpinned = Message unpinned from starboard.
 sb-message-frozen = Message frozen at **{ $star_count }** stars. Star count will no longer change.
 sb-message-unfrozen = Message unfrozen. Star count can now change again.
 # $old_count is the old star count, $new_count is the new star count
-sb-message-recounted = Recounted stars for message.
-    **Before:** { $old_count } { "⭐" }
-    **After:** { $new_count } { "⭐" }
-
+sb-message-recounted =
+    Recounted stars for message.
+    { "**" }Before:** { $old_count } { "⭐" }
+    { "**" }After:** { $new_count } { "⭐" }
 
 # ==========================================
 # Milestone Settings
@@ -574,8 +575,10 @@ sb-tier-stars = { $count } Stars
 # $emoji is the tier emoji, $tier is the tier name
 sb-milestone-embed-title = { $emoji } Milestone Reached: { $tier }!
 # $star_count is the current star count, $preview is a message content preview
-sb-milestone-embed-description = A message has reached **{ $star_count }** stars!
-    **Preview:**
+sb-milestone-embed-description =
+    A message has reached **{ $star_count }** stars!
+    
+    { "**" }Preview:**
     { $preview }
 sb-milestone-embed-field-stars = { "⭐" } Star Count
 # $star_count is the current star count
@@ -594,8 +597,10 @@ sb-milestone-embed-footer = { "🎉" } { $milestone } star milestone
 # $emoji is the tier emoji, $milestone is the milestone number
 sb-milestone-dm-title = { $emoji } Your message hit { $milestone } stars!
 # $guild is the server name, $star_count is the current star count, $tier is the tier name, $preview is a message content preview
-sb-milestone-dm-description = Congratulations! Your message in **{ $guild }** reached **{ $star_count }** stars and achieved the **{ $tier }** milestone!
-    **Your message:**
+sb-milestone-dm-description =
+    Congratulations! Your message in **{ $guild }** reached **{ $star_count }** stars and achieved the **{ $tier }** milestone!
+    
+    { "**" }Your message:**
     { $preview }
 sb-milestone-dm-field-jump = View Message
 # $url is the message jump URL

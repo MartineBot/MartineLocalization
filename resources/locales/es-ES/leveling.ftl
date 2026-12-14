@@ -153,9 +153,8 @@ lvlconvert-fetch-failed = Lo siento, algo salió mal al intentar obtener datos d
 lvlconvert-embed-title = `{ $server_name }` Migración de datos del sistema de niveles - { $bot_name }
 lvlconvert-embed-description = Se encontraron { $members_count } miembros con datos de niveles para migrar.
 lvlconvert-embed-serversettings = Ajustes del servidor
-lvlconvert-embed-serversettings-exp = **Tasa de exp:** { $exp_rate }
-    **Exp per message:** { $exp_per_message }
-
+lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
+    { "**" }Exp per message:** { $exp_per_message }
 lvlconvert-embed-roles = Recompensas de roles
 lvlconvert-embed-roles-none = No se han establecido recompensas de roles.
 # max.length: 45

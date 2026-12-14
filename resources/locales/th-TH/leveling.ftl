@@ -153,9 +153,8 @@ lvlconvert-fetch-failed = ขออภัย เกิดข้อผิดพ�
 lvlconvert-embed-title = การย้ายข้อมูลระบบเลเวลของ { $server_name } - จาก { $bot_name }
 lvlconvert-embed-description = พบข้อมูลเลเวลของสมาชิกทั้งหมด { $members_count } คนที่พร้อมย้ายข้อมูล
 lvlconvert-embed-serversettings = การตั้งค่าเซิร์ฟเวอร์
-lvlconvert-embed-serversettings-exp = **อัตราตัวคูณ EXP:** { $exp_rate }
-    **Exp per message:** { $exp_per_message }
-
+lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
+    { "**" }Exp per message:** { $exp_per_message }
 lvlconvert-embed-roles = รางวัลยศตามเลเวล
 lvlconvert-embed-roles-none = ยังไม่ได้ตั้งค่ายศรางวัล
 # max.length: 45

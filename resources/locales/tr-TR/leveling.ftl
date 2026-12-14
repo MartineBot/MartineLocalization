@@ -153,9 +153,8 @@ lvlconvert-fetch-failed = Üzgünüz, { $bot_name } adresinden veri almaya çal�
 lvlconvert-embed-title = `{ $server_name }` leveler veri̇ geçi̇şi̇ - { $bot_name }
 lvlconvert-embed-description = Taşınacak seviye verilerine sahip { $members_count } üyeleri bulundu.
 lvlconvert-embed-serversettings = Sunucu ayarları
-lvlconvert-embed-serversettings-exp = **Xp oranı:** { $exp_rate }
-    **Exp per message:** { $exp_per_message }
-
+lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
+    { "**" }Exp per message:** { $exp_per_message }
 lvlconvert-embed-roles = Rol Ödülleri
 lvlconvert-embed-roles-none = Rol ödülleri belirlenmedi.
 # max.length: 45
