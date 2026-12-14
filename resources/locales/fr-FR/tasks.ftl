@@ -1,20 +1,22 @@
 # $count is the number of paused alerts in this channel, $limit the number the server keeps per platform, $link the server's Alerts page.
 premium-end-notice-ended =
     { $count ->
-        [one] Premium ended on this server, so 1 alert in this channel is paused.
-       *[other] Premium ended on this server, so { $count } alerts in this channel are paused.
-    } On each platform the server keeps its { $limit } oldest alerts. An admin can renew, or choose which alerts to keep, on the dashboard: { $link }
+        [one] L'abonnement Premium a pris fin sur ce serveur ; par conséquent, 1 alerte dans cette chaine est suspendue.
+       *[autre] L'abonnement Premium a pris fin sur ce serveur ; par conséquent, { $count } alertes de cette chaine sont suspendues.
+    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut renouveler l'abonnement ou choisir les alertes à conserver depuis le tableau de bord : { $link }
 premium-end-notice-tier =
     { $count ->
-        [one] This server's Premium tier changed, so 1 alert in this channel is paused.
-       *[other] This server's Premium tier changed, so { $count } alerts in this channel are paused.
-    } On each platform the server keeps its { $limit } oldest alerts. An admin can go back up a tier, or choose which alerts to keep, on the dashboard: { $link }
+        [one] Le niveau Premium de ce serveur a changé ; par conséquent, 1 alerte dans cette chaine est suspendue.
+       *[autre] Le niveau Premium de ce serveur a changé ; par conséquent, { $count } alertes de cette chaine sont suspendues.
+    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut passer à un niveau supérieur ou choisir les alertes à conserver depuis le tableau de bord : { $link }
 premium-end-notice-over-limit =
     { $count ->
-        [one] This server has more alerts than its plan allows, so 1 alert in this channel is now paused.
-       *[other] This server has more alerts than its plan allows, so { $count } alerts in this channel are now paused.
-    } On each platform the server keeps its { $limit } oldest alerts. An admin can see Premium, or choose which alerts to keep, on the dashboard: { $link }
+        [one] Ce serveur a dépassé le nombre d'alertes autorisé par son forfait ; par conséquent, 1 alerte de cette chaine est désormais suspendue.
+       *[autre] Ce serveur a plus d'alertes que ne le permet son forfait ; par conséquent, { $count } alertes de cette chaine sont désormais suspendues.
+    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut consulter la version Premium ou choisir les alertes à conserver depuis le tableau de bord : { $link }
 # $server is the server's name.
-premium-end-owner-title = Premium ended on { $server }
+premium-end-owner-title = L'abonnement Premium a pris fin le { $server }
 # $link is the Premium page.
-premium-end-owner-body = Alerts over the free limit are paused (the oldest keep posting), Martine is back to her own avatar, banner and bio, and Leveling's spam guard uses its defaults. No alert was deleted. Whoever pledged can renew, or you can see the plans: { $link }
+premium-end-owner-body = Les alertes dépassant la limite gratuite sont suspendues (les plus anciennes continuent d'être publiées), Martine a retrouvé son avatar, sa bannière et sa biographie d'origine, et le filtre anti-spam de Leveling utilise ses paramètres par défaut. Aucune alerte n'a été supprimée. Les personnes ayant souscrit un abonnement peuvent le renouveler, ou vous pouvez consulter les formules proposées : { $link }
+# Sent instead of premium-end-owner-body when the Premium that Martine's team gave the server reaches its end date. $link is the Premium page.
+premium-end-owner-body-grant = Alerts over the free limit are paused (the oldest keep posting), Martine is back to her own avatar, banner and bio, and Leveling's spam guard uses its defaults. No alert was deleted. The Premium Martine's team gave this server has reached its end date. You can see the plans: { $link }

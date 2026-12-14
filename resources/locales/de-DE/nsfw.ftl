@@ -173,6 +173,8 @@ favorite-added =
     Use { $cmd_mention } to browse all your favorites.
 favorite-already-exists = Dieses Bild befindet sich bereits in Ihren Favoriten!
 favorite-removed = Bild aus Ihren Favoriten entfernt.
+# The answer to the Favorite button on a picture the staff removed from Martine (it can no longer be saved).
+favorite-picture-removed = This picture was removed.
 favorite-limit-reached =
     Sie haben die maximale Anzahl von Favoriten erreicht ({ $limit })! Entfernen Sie einige, um mehr hinzuzufügen.
     Holen Sie sich Premium für unbegrenzte Favoriten: { $premium_url }

@@ -219,4 +219,4 @@ help-info_bot_clusters = Affiche les statistiques des clusters.
 # max.length: 100
 help-info_bot_currentcluster = Affiche des informations sur le cluster actuel.
 # max.length: 100
-help-help = Get the list of commands and important links.
+help-help = Consultez la liste des commandes et des liens utiles.

@@ -71,7 +71,7 @@ auto-setup-description =
     - Les images sont envoyées toutes les 5 minutes, par défaut. Utilise le bouton "Modifier le délai" pour le mettre à jour.
 auto-setup-current = Paramètres actuels :
 auto-setup-enabled = **Activé :** { $enabled }
-auto-setup-paused = Paused on the dashboard
+auto-setup-paused = En pause sur le table de bord
 auto-setup-delay = **Délai :** { $delay }
 auto-setup-amount = **Quantité :** { $amount }
 auto-setup-categories = Catégories activées :
@@ -107,7 +107,7 @@ auto-setup-max-webhooks = Nombre maximum de webhooks atteint dans ce salon. Supp
 auto-setup-enabled-success = Autoporn activé dans { $channel }.
 auto-setup-enabled-tip = Par défaut, les images sont envoyées toutes les 5 minutes. Utilise le bouton "Modifier le délai" pour le mettre à jour.
 auto-setup-disabled = Autoporn désactivé dans { $channel }.
-auto-setup-disabled-webhook-kept = I couldn't delete my autoporn webhook here. You can delete it in this channel's settings, under Integrations.
+auto-setup-disabled-webhook-kept = Je ne peux pas à supprimer mon webhook « autoporn » ici. Tu peux le supprimer dans les paramètres de cette chaîne, dans la section « Intégrations ».
 auto-setup-delay-no-premium = Le délai pour l'autoporn ne peut être modifié que pour les serveurs de niveau `Premium Server Silver` (ou supérieur) ! Consulte nos niveaux Premium ici : { $premium_url }
 auto-setup-amount-no-premium = La quantité d'images pour l'autoporn ne peut être modifié que pour les serveurs de niveau `Premium Server Silver` (ou supérieur) ! Consulte nos niveaux Premium ici : { $premium_url }
 auto-status-title = Statut de l'autoporn dans { $guild }
@@ -121,8 +121,8 @@ auto-status-categories =
 # $count will be the number of channels left out of the status.
 auto-status-more =
     { $count ->
-        [one] { $count } more channel is not shown.
-       *[other] { $count } more channels are not shown.
+        [une] { $count } autre chaîne n'est pas affichée.
+       *[autres] { $count } autres chaînes ne sont pas affichées.
     }
 # max.length: 80
 auto-status-getback-btn = Retour à la configuration
@@ -173,6 +173,8 @@ favorite-added =
     Utilisez { $cmd_mention } pour parcourir tous vos favoris.
 favorite-already-exists = Cette image figure déjà dans vos favoris !
 favorite-removed = Image retirée de vos favoris.
+# The answer to the Favorite button on a picture the staff removed from Martine (it can no longer be saved).
+favorite-picture-removed = This picture was removed.
 favorite-limit-reached =
     Vous avez atteint le nombre maximal de favoris ({ $limit }) ! Supprimez-en pour en ajouter d'autres.
     Passez à la version Premium pour profiter d'un nombre illimité de favoris : { $premium_url }
@@ -187,56 +189,56 @@ favorite-modal-invalid = Désolé, mais ce n'est pas un nombre d'image valide !
 like-added =
     Vous avez aimé cette image ! { $emoji }
     Utilisez { $cmd_mention } pour parcourir vos images aimées ou { $leaderboard_cmd_mention } pour voir les images les plus votées.
-like-removed = You removed your like.
+like-removed = Tu as retiré ton « J'aime ».
 like-changed-to-like =
-    You changed your vote to a like! { $emoji }
-    Use { $cmd_mention } to browse your liked images or { $leaderboard_cmd_mention } to see the top voted images.
+    Vous avez transformé votre vote en « J'aime » ! { $emoji }
+    Utilisez { $cmd_mention } pour parcourir les images que vous avez aimées ou { $leaderboard_cmd_mention } pour voir les images les plus votées.
 like-changed-to-dislike =
-    You changed your vote to a dislike.
-    Use { $cmd_mention } to browse your disliked images or { $leaderboard_cmd_mention } to see the top voted images.
+    Vous avez modifié votre vote pour indiquer que vous n'aimez pas.
+    Utilisez { $cmd_mention } pour parcourir les images que vous n'aimez pas ou { $leaderboard_cmd_mention } pour voir les images les mieux notées.
 dislike-added =
-    You disliked this image.
-    Use { $cmd_mention } to browse your disliked images or { $leaderboard_cmd_mention } to see the top voted images.
-dislike-removed = You removed your dislike.
+    Vous n'avez pas aimé cette image.
+    Utilisez { $cmd_mention } pour parcourir vos images désaimées ou { $leaderboard_cmd_mention } pour voir les images les plus votées.
+dislike-removed = Tu as supprimé ton « Je n'aime pas ».
 # max.length: 45
-like-modal-title = Like an image
+like-modal-title = J'aime une image
 # max.length: 45
-dislike-modal-title = Dislike an image
+dislike-modal-title = Je n'aime pas une image
 # max.length: 45
 vote-modal-label = Numéro de l'image
 # max.length: 100
-vote-modal-placeholder = The image number to vote on (e.g. 1, 2, 3)...
+vote-modal-placeholder = Le numéro de l'image sur laquelle voter (par exemple : 1, 2, 3)...
 vote-modal-invalid = Désolé, mais ce n'est pas un nombre d'image valide !
 # Favorites command
 # max.length: 100
-help-favorites = View and manage your saved favorite NSFW images.
-favorites-title = Your Favorites ({ $index }/{ $count })
-favorites-empty = You don't have any favorites yet! Use the { $emoji } button on images to save them.
+help-favorites = Voir et gérer vos images NSFW favorites enregistrées.
+favorites-title = Vos favoris ({ $index }/{ $count })
+favorites-empty = Tu n'as encore aucun favori ! Utilise le bouton { $emoji } sur les images pour les enregistrer.
 favorites-entry = [{ $category }]({ $url }) - { $date }
 # max.length: 80
-favorites-remove-btn = Remove Favorite
-favorites-remove-confirm = Are you sure you want to remove favorite #{ $index }?
+favorites-remove-btn = Retirer des favoris
+favorites-remove-confirm = Êtes-vous sûr de vouloir supprimer le favori #{ $index } ?
 # max.length: 80
-favorites-remove-confirm-btn = Confirm Delete
-favorites-remove-success = Favorite #{ $index } removed successfully!
-favorites-remove-invalid = Sorry, but this is not a valid favorite number!
-favorites-title-collage = Your Favorites (page { $page }/{ $total_pages }, { $count } total)
+favorites-remove-confirm-btn = Confirmer la suppression
+favorites-remove-success = Le favori #{ $index } a été supprimé avec succès !
+favorites-remove-invalid = Désolé, mais ce numéro préféré n'est pas valide !
+favorites-title-collage = Vos favoris (page { $page }/{ $total_pages }, { $count } au total)
 # max.length: 45
-favorites-remove-modal-title = Remove a favorite
+favorites-remove-modal-title = Retirer un favori
 # max.length: 45
 favorites-remove-modal-label = Numéro de l'image
 # max.length: 100
-favorites-remove-modal-placeholder = Which image to remove? (1-{ $max })
-favorites-remove-modal-invalid = Please enter a valid number between 1 and { $max }.
+favorites-remove-modal-placeholder = Quelle image retirer ? (1-{ $max})
+favorites-remove-modal-invalid = Veuillez saisir un nombre valide compris entre 1 et { $max }.
 # Leaderboard command
 # max.length: 100
-help-nsfwleaderboard = View the NSFW leaderboard for most liked images and active users.
+help-nsfwleaderboard = Consultez le classement NSFW des images les plus appréciées et des utilisateurs les plus actifs.
 # max.length: 100
-nsfwleaderboard-parameter-type-description = The leaderboard type: images or users.
-leaderboard-images-title = Most Liked Images ({ $total_likes } likes and { $total_dislikes } dislikes)
-leaderboard-users-title = Most Active Users
-leaderboard-no-data = No data to display yet!
-leaderboard-image-entry = { $rank }. { $likes } { $dislikes } (score: { $score })
+nsfwleaderboard-parameter-type-description = Type de classement : images ou utilisateurs.
+leaderboard-images-title = Images les plus appréciées ({ $total_likes } « J'aime » et { $total_dislikes } « Je n'aime pas »)
+leaderboard-users-title = Utilisateurs les plus actifs
+leaderboard-no-data = Pas encore de données à afficher !
+leaderboard-image-entry = { $rank }. { $likes } { $dislikes } (score : { $score })
 leaderboard-page-info = Page { $page }/{ $total_pages }
 # max.length: 100
 help-autoporn = Configurer l'autoporn dans ce salon, et voir le statut de celui-ci sur ce serveur.
@@ -272,14 +274,14 @@ e621-parameter-amount-description = Le nombre d'images à envoyer.
 e621-parameter-private-description = Définir à "True" et la commande ne sera visible que pour vous.
 # Likes command
 # max.length: 100
-help-nsfwlikes = View your liked and disliked NSFW images.
+help-nsfwlikes = Consultez les images NSFW que vous avez aimées et celles que vous n'avez pas aimées.
 # max.length: 100
 nsfwlikes-parameter-private-description = Définir à "True" et la commande ne sera visible que pour vous.
-likes-title = Your { $type } Images (page { $page }/{ $total_pages }, { $count } total)
-likes-empty-liked = You haven't liked any images yet! Use the 👍 button on images to like them.
-likes-empty-disliked = You haven't disliked any images yet.
+likes-title = Vos { $type } Images (page { $page }/{ $total_pages }, { $count } total)
+likes-empty-liked = Tu n'as encore aimé aucune image ! Utilise le bouton 👍 sur les images pour les aimer.
+likes-empty-disliked = Vous n'avez pas encore aimé d'images.
 # max.length: 150
-likes-select-placeholder = Filter by vote type...
+likes-select-placeholder = Filtrer par type de vote...
 # max.length: 100
 help-realbooru = Rechercher du vrai porn.
 # max.length: 100

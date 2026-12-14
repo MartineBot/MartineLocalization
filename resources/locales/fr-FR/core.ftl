@@ -78,83 +78,83 @@ button-no-perms = Tu n'es pas autorisé à utiliser ce bouton.
 ## the code adds them. The join-msg-* lines above are an older version that no code reads.
 
 # $server will be the server's name.
-join-title = Martine is in { $server }.
-join-lead = She already answers her commands. Three minutes in the dashboard and your server has live alerts, levels and giveaways.
+join-title = Martine se trouve sur { $server }.
+join-lead = Elle obéit déjà à vos commandes. En trois minutes, votre serveur dispose, via le tableau de bord, d'alertes en temps réel, de niveaux et de cadeaux promotionnels.
 # Shown instead of join-lead when Martine is missing permissions she asked for when she was added.
-join-lead-missing = She is in, but she is missing some permissions. Grant them so every module works.
+join-lead-missing = Elle est installée, mais il lui manque certaines autorisations. Accordez-les pour que tous les modules fonctionnent.
 # $count will be the number of missing permissions.
 join-missing-title =
     { $count ->
-        [one] Martine is missing 1 permission
-       *[other] Martine is missing { $count } permissions
+        [one] Il manque 1 autorisation à Martine
+       *[other] Il manque { $count } autorisations à Martine
     }
-join-missing-body = Some modules cannot work without them. Add Martine again to grant them; her settings stay as they are.
+join-missing-body = Certains modules ne peuvent pas fonctionner sans ces autorisations. Ajoutez à nouveau Martine pour les lui accorder ; ses paramètres resteront inchangés.
 # max.length: 80
-join-missing-fix = Grant the permissions
+join-missing-fix = Accorder les autorisations
 # max.length: 80
-join-dashboard = Set her up in the dashboard
+join-dashboard = Installe-la sur le tableau de bord
 # max.length: 80
-join-tutorials = Read the tutorials
-join-start-title = Start with one of these.
+join-tutorials = Lisez les tutoriels
+join-start-title = Commencez par l'un d'entre eux.
 # $server will be the server's name.
-join-start-lead = Each opens its page in { $server }'s dashboard.
+join-start-lead = Chacune ouvre sa page dans le tableau de bord de { $server }.
 # How long a step takes. $count will be the number of minutes.
 join-start-minutes =
     { $count ->
-        [one] 1 minute
-       *[other] { $count } minutes
+        [un] 1 minute
+       *[autre] { $count } minutes
     }
 # The link to a step's tutorial on martinebot.com.
-join-start-tutorial = Tutorial
-join-alerts-title = Post when your streamers go live
-join-alerts-line = Twitch, YouTube, Kick, TikTok, X, Bluesky and Mastodon, in the channel you pick.
+join-start-tutorial = Tutoriel
+join-alerts-title = Publier quand vos streamers vont en direct
+join-alerts-line = Twitch, YouTube, Kick, TikTok, X, Bluesky et Mastodon, sur la plateforme de votre choix.
 # max.length: 80
-join-alerts-cta = Add your first alert
-join-leveling-title = Reward the people who show up
-join-leveling-line = EXP for chatting, a profile card, and the roles you give at the levels you choose.
+join-alerts-cta = Ajoutez votre première alerte
+join-leveling-title = Récompensez les personnes qui se présentent
+join-leveling-line = Des EXP pour les discussions, une fiche de profil et les rôles que vous attribuez aux niveaux de votre choix.
 # max.length: 80
-join-leveling-cta = Turn on Leveling
-join-giveaways-title = Run your first giveaway
-join-giveaways-line = Prize, timer and winners: she counts the entries and draws when it ends.
+join-leveling-cta = Activer la mise à niveau
+join-giveaways-title = Organisez votre premier jeu-concours
+join-giveaways-line = Prix, compte à rebours et gagnants : c'est elle qui compte les participations et procède au tirage au sort à la fin du concours.
 # max.length: 80
-join-giveaways-cta = Start a giveaway
+join-giveaways-cta = Lancer un giveaway
 # $server will be the server's name.
-join-premium-title = Make her yours on { $server }.
+join-premium-title = Faites-en la vôtre sur { $server }.
 # $price will be Silver's monthly price, for example €5. $days will be the length of Silver's free trial, in days.
 join-premium-line =
-    Her own avatar, banner and bio on your server. Silver from { $price } a month, first { $days ->
-        [one] day
-       *[other] { $days } days
-    } free.
+    Son propre avatar, sa bannière et sa biographie sur votre serveur. Abonnement « Silver » à partir de { $price } par mois ; les premiers { $days ->
+        [un] jour
+       *[autres] { $days } jours
+    } sont gratuits.
 # Shown instead of join-premium-line when Silver has no free trial. $price as above.
-join-premium-line-no-trial = Her own avatar, banner and bio on your server. Silver from { $price } a month.
+join-premium-line-no-trial = Son propre avatar, sa bannière et sa biographie sur votre serveur. Abonnement « Silver » à partir de { $price } par mois.
 # max.length: 80
-join-premium-cta = See Premium
+join-premium-cta = Voir Premium
 # $invite_url will be the support server's invite link.
-join-support = Questions? Ask in [the support server]({ $invite_url }).
+join-support = Des questions ? Posez-les sur [the support server]({ $invite_url }).
 # Above the language picker. $language will be the name of the server's language for Martine, for example English.
-join-language-lead = Martine answers in { $language } on this server. Pick another language for everyone here:
+join-language-lead = Martine répond dans { $language } sur ce serveur. Choisissez une autre langue pour tous les utilisateurs ici :
 # The language picker before anything is picked.
 # max.length: 150
-join-language-placeholder = Martine's language on this server
+join-language-placeholder = Le langage de Martine sur ce serveur
 # Under each language in the picker. $progress will be how much of Martine is translated into it, from 0 to 100.
 # max.length: 100
-join-language-progress = { $progress }% translated
+join-language-progress = { $progress }% traduit
 # The private answers to a pick. $language will be the language's name.
-join-language-changed = Martine now speaks { $language } on this server.
-join-language-same = Martine already speaks { $language } on this server.
+join-language-changed = Martine parle maintenant { $language } sur ce serveur.
+join-language-same = Martine parle déjà { $language } sur ce serveur.
 # Added after join-language-changed when the language is less than 95% translated. $progress as above, $link will be Martine's Crowdin page.
-join-language-contribute = { $language } is { $progress }% translated. You can help finish it on Crowdin: { $link }
+join-language-contribute = { $language } est traduit à { $progress } %. Vous pouvez contribuer à le terminer sur Crowdin : { $link }
 # The private answer to someone who may not change the language.
-join-language-not-allowed = Only the server's admins and members with Manage Server can change Martine's language.
+join-language-not-allowed = Seuls les administrateurs du serveur et les membres disposant du droit « Gérer le serveur » peuvent modifier la langue de Martine.
 # $command will be the language command, for example ,language.
-join-language-failed = Martine couldn't change the language. Try again, or use { $command }.
+join-language-failed = Martine n'a pas réussi à changer la langue. Réessayez, ou utilisez { $command }.
 # The four lines below are for the same card sent in a direct message to the person who added Martine. A direct message has no "this server", so they name it.
 # Above the language picker. $language will be the name of the server's language for Martine, for example English. $server will be the server's name.
-join-language-lead-private = Martine answers in { $language } on { $server }. Pick another language for everyone there:
+join-language-lead-private = Martine répond dans { $language } sur { $server }. Choisissez une autre langue pour tous les utilisateurs de ce site :
 # The language picker before anything is picked. $server will be the server's name, which can be long: keep the rest short.
 # max.length: 60
-join-language-placeholder-private = Martine's language on { $server }
+join-language-placeholder-private = La langue de Martine sur { $server }
 # The private answers to a pick. $language will be the language's name, $server the server's name.
-join-language-changed-private = Martine now speaks { $language } on { $server }.
-join-language-same-private = Martine already speaks { $language } on { $server }.
+join-language-changed-private = Martine parle maintenant { $language } sur { $server}.
+join-language-same-private = Martine parle déjà { $language } sur { $server}.

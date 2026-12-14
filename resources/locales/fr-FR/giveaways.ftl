@@ -32,10 +32,10 @@ giveaway-roll-total-entries =
        *[other] participants
     } au total !
 giveaway-roll-gg = Félicitations { $winners } !
-giveaway-roll-nothing = But no one entered. { $emoji }
+giveaway-roll-nothing = Mais personne n'a participé. { $emoji}
 giveaway-roll-none-left =
-    No one left to draw for { $prize }: every entrant has already won.
-    It was { $prize }
+    Il n'y a plus personne à tirer au sort pour { $prize } : tous les participants ont déjà gagné.
+    C'était { $prize }
 giveaway-ended = Giveaway terminé
 giveaway-ended-time = Le giveaway s'est terminé à { $locale_formatted_time } !
 giveaway-no-winners = Personne n'a gagné
@@ -103,8 +103,8 @@ giveaway-setup-roles-condition =
     Les participants doivent-ils avoir tous les rôles ou seulement l'un d'entre eux ?
     La valeur par défaut est `all`.
 giveaway-setup-roles-condition-invalid = Cette valeur est invalide. Réessaie avec `any` ou `all`.
-giveaway-setup-rolescondition-invalid = This is not a valid condition, it must be either `any` or `all`.
-giveaway-setup-config-roles-missing = These default roles no longer exist on this server, so this giveaway was created without them: { $roles }
+giveaway-setup-rolescondition-invalid = Ce n'est pas une condition valide, elle doit être soit `any` soit `all`.
+giveaway-setup-config-roles-missing = Ces rôles par défaut n'existent plus sur ce serveur ; cette offre a donc été créée sans eux : { $roles }
 giveaway-setup-joindays = Depuis combien de jours les membres devraient-ils être dans le serveur ?
 giveaway-setup-joindays-too-low = Le minimum est de 1 jour. Réessaie avec un nombre plus élevé.
 giveaway-setup-bypassrole = Souhaites-tu déterminer un rôle qui contourne les conditions définies préalablement ?
@@ -209,8 +209,8 @@ giveaway_settings_winners-parameter-winners-description = Le nombre de gagnants 
 giveaway-settings-winners-success = Le nombre de gagnants par défaut des giveaways est défini sur { $winners } pour ce serveur.
 giveaway-settings-winners-reset = Le nombre de gagnants par défaut des giveaways est réinitialisé sur ce serveur.
 # max.length: 100
-help-giveaway_settings_bypassrole = Set the default role that will bypass requirements for giveaways in this server. Don't specify to reset.
+help-giveaway_settings_bypassrole = Définit le rôle par défaut qui contournera les exigences pour giveaways dans ce serveur. Ne pas spécifier à réinitialiser.
 # max.length: 100
-giveaway_settings_bypassrole-parameter-role-description = The role that will be default bypass role for giveaways.
-giveaway-settings-bypassrole-success = Successfully set the default bypass role for giveaways in this server to { $bypassrole }.
-giveaway-settings-bypassrole-reset = Successfully reset the default bypass role for giveaways in this server.
+giveaway_settings_bypassrole-parameter-role-description = Le rôle qui sera par défaut de contourner le rôle pour giveaways.
+giveaway-settings-bypassrole-success = Le rôle de contournement par défaut pour giveaways de ce serveur a été défini avec succès à { $bypassrole}.
+giveaway-settings-bypassrole-reset = Réinitialisation réussie du rôle de contournement par défaut pour giveaways sur ce serveur.

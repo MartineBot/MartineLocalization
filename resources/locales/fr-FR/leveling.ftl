@@ -36,103 +36,103 @@ rep-success =
     { $member } vous venez de recevoir un point de réputation de la part de { $author }!
     Vous avez maintenant { $rep_count } points de réputation ! { $emoji }
 # max.length: 100
-help-lvlset = Manage all leveler settings.
+help-lvlset = Gérer tous les paramètres du niveleur.
 # max.length: 100
-help-lvlset_show = Shows the current settings of this server.
+help-lvlset_show = Affiche les paramètres actuels de ce serveur.
 # max.length: 100
-help-lvlset_toggle = Enable/disable leveling in this server.
+help-lvlset_toggle = Activer/déactiver la progression de niveau sur ce serveur.
 # max.length: 100
-help-lvlset_setlvl = Set manually the level of a member.
+help-lvlset_setlvl = Définir manuellement le niveau d'un membre.
 # max.length: 100
-lvlset_setlvl-parameter-level-description = The level to give to the member.
+lvlset_setlvl-parameter-level-description = Le niveau à donner au membre.
 # max.length: 100
-lvlset_setlvl-parameter-member-description = The member to update its level. (Min. 1 and max. 9999)
+lvlset_setlvl-parameter-member-description = Le membre à mis à jour son niveau. (min. 1 et max. 9999)
 # max.length: 100
-help-lvlset_resetrep = Reset reputation points of a selected member.
+help-lvlset_resetrep = Réinitialiser les points de réputations du membre sélectionné.
 # max.length: 100
-lvlset_resetrep-parameter-member-description = The member to reset levels and exp.
+lvlset_resetrep-parameter-member-description = Le membre à réinitialiser les points et l'expérience.
 # max.length: 100
-help-lvlset_resetlvl = Reset level and exp of a selected member.
+help-lvlset_resetlvl = Réinitialiser le niveau et l'expérience d'un membre sélectionné.
 # max.length: 100
-lvlset_resetlvl-parameter-member-description = The member to reset reputation points.
+lvlset_resetlvl-parameter-member-description = Le membre qui doit réinitialiser les points de réputation.
 # max.length: 100
-help-lvlset_resetrepall = Reset reputation points of all stored members.
+help-lvlset_resetrepall = Réinitialiser les points de réputations du membre sélectionné.
 # max.length: 100
-help-lvlset_resetlvlall = Reset level and exp of all stored members.
+help-lvlset_resetlvlall = Réinitialiser le niveau et l'expérience de tous les membres enregistrés.
 # max.length: 100
-help-lvlset_roles = Manage roles reward.
+help-lvlset_roles = Gérer les récompenses de rôles.
 # max.length: 100
-help-lvlset_roles_mode = Set if members will only have the higher role reward, or if it will be cumulative.
+help-lvlset_roles_mode = Définir si les membres auront seulement la plus grande récompense de rôle, ou si elle sera cumulative.
 # max.length: 100
-help-lvlset_roles_add = Adds a reward role.
+help-lvlset_roles_add = Ajouter une récompense de rôle.
 # max.length: 100
-lvlset_roles_add-parameter-level-description = The level on which you want to bind the role.
+lvlset_roles_add-parameter-level-description = Le niveau auquel vous souhaitez lier le rôle.
 # max.length: 100
-lvlset_roles_add-parameter-role-description = The role that will be added for this level.
+lvlset_roles_add-parameter-role-description = Le rôle qui sera ajouté a ce niveau.
 # max.length: 100
-help-lvlset_roles_remove = Removes a reward role.
+help-lvlset_roles_remove = Supprime un rôle de récompense.
 # max.length: 100
-lvlset_roles_remove-parameter-level-description = The level on which the role is currently binded.
+lvlset_roles_remove-parameter-level-description = Le niveau auquel le rôle est actuellement lié.
 # max.length: 100
-help-lvlset_lvlup = Manage level ups settings.
+help-lvlset_lvlup = Gérer les paramètres de passage au niveau supérieur.
 # max.length: 100
-help-lvlset_lvlup_destination = Set the destination of level up messages.
+help-lvlset_lvlup_destination = Définir la destination des messages de passage au niveau supérieur.
 # max.length: 100
-lvlset_lvlup_destination-parameter-destination-description = member for member's DMs, current for current lvlup channel, or channel ID/mention.
+lvlset_lvlup_destination-parameter-destination-description = membre pour les messages privés d'un membre, « current » pour le passage de niveau actuel de la chaîne, ou l'identifiant du canal/une mention.
 # max.length: 100
-help-lvlset_lvlup_message = Set the level up message.
+help-lvlset_lvlup_message = Définir le message au niveau supérieur.
 # max.length: 100
-lvlset_lvlup_message-parameter-message-description = You can use `[member]` for member mention, and `[lvl]` for the level the member reached.
+lvlset_lvlup_message-parameter-message-description = Vous pouvez utiliser `[member]` pour mentionner un membre, et `[lvl]` pour indiquer le niveau atteint par ce membre.
 # max.length: 100
-help-lvlset_exp = Manage exp settings.
+help-lvlset_exp = Gérer le paramètres de passage de niveau supérieur.
 # max.length: 100
-help-lvlset_exp_rate = Set the exp rate/multiplier. From 0.1 to 5.0. Default to 1.0.
+help-lvlset_exp_rate = Définir le taux de passage de niveau supérieur/multiplicateur. De 0,1 à 5,0. Valeur par défaut : 1,0.
 # max.length: 100
-lvlset_exp_rate-parameter-rate-description = The exp rate to set.
+lvlset_exp_rate-parameter-rate-description = Le taux d'expérience à définir.
 # max.length: 100
-help-lvlset_exp_message = Set how much exp will be given for a message sent.
+help-lvlset_exp_message = Définissez la quantité d'expérience attribuée pour chaque message envoyé.
 # max.length: 100
-lvlset_exp_message-parameter-minimum-description = The minimum exp that will be given. (Max. 200)
+lvlset_exp_message-parameter-minimum-description = L'expérience minimale qui sera donnée. (Max. 200)
 # max.length: 100
-lvlset_exp_message-parameter-maximum-description = The maximum exp that will be given. (Max. 200)
+lvlset_exp_message-parameter-maximum-description = L'expérience maximale qui sera donnée. (Max. 200)
 # max.length: 100
-help-lvlset_exp_cooldown = [Server Premium Silver] Set the exp cooldown in seconds. Default is 60.
+help-lvlset_exp_cooldown = [Serveur Premium Silver] Définissez le délai de recharge de l'expérience en secondes. La valeur par défaut est 60.
 # max.length: 100
-lvlset_exp_cooldown-parameter-cooldown-description = The cooldown value (in seconds) to set. Must be between 10s and 21600s. Default is 60.
+lvlset_exp_cooldown-parameter-cooldown-description = Le temps de récupération (en secondes) à définir. Doit être compris entre 10s et 21600s. Valeur par défaut est 60.
 # max.length: 100
-help-lvlset_exp_msglength = [Server Premium Silver] Set minimum message length for exp gain. Default is 5.
+help-lvlset_exp_msglength = [Serveur Premium Silver] Définit la longueur minimale des messages pour gagner des points d'expérience. La valeur par défaut est 5.
 # max.length: 100
-help-lvlset_ignore = Manage ignore settings.
+help-lvlset_ignore = Gérer les paramètres d'ignorance.
 # max.length: 100
-help-lvlset_ignore_addchannel = Add a channel where members will not get exp.
+help-lvlset_ignore_addchannel = Ajouter une chaîne où les membres ne recevront pas d'expérience.
 # max.length: 100
-lvlset_ignore_addchannel-parameter-channel-description = The channel to add to the ignore list.
+lvlset_ignore_addchannel-parameter-channel-description = La chaîne à ajouter sur la liste des ignorés.
 # max.length: 100
-help-lvlset_ignore_rmchannel = Remove an ignored channel.
+help-lvlset_ignore_rmchannel = Supprimer une chaîne ignorée.
 # max.length: 100
-lvlset_ignore_rmchannel-parameter-channel-description = The channel to remove from the ignore list. Must be a text channel.
+lvlset_ignore_rmchannel-parameter-channel-description = La chaîne à retirer de la liste des chaînes ignorées. Il doit s'agir d'une chaîne de texte.
 # max.length: 100
-help-lvlset_ignore_addrole = Add a role where members will not get exp.
+help-lvlset_ignore_addrole = Ajouter un rôle où les membres ne recevront pas d'expérience.
 # max.length: 100
-lvlset_ignore_addrole-parameter-role-description = The role to add to the ignore list.
+lvlset_ignore_addrole-parameter-role-description = Le rôle à ajouter sur la liste des ignorés.
 # max.length: 100
-help-lvlset_ignore_rmrole = Remove an ignored role.
+help-lvlset_ignore_rmrole = Supprimer un rôle ignoré.
 # max.length: 100
-lvlset_ignore_rmrole-parameter-role-description = The role to remove from the ignore list.
+lvlset_ignore_rmrole-parameter-role-description = Le rôle à supprimer de la liste des ignorés.
 # max.length: 100
-help-lvlset_rep = Manage rep settings.
+help-lvlset_rep = Gérer les paramètres de réputation.
 # max.length: 100
-help-lvlset_rep_cooldown = Set the rep cooldown in seconds. Default is 5 minutes (300s).
+help-lvlset_rep_cooldown = Définit le temps de recharge de la réputation en secondes. Valeur par défaut est 5 minutes (300s).
 # max.length: 100
-lvlset_rep_cooldown-parameter-cooldown-description = The rep cooldown value. Default is 5 minutes (300s).
+lvlset_rep_cooldown-parameter-cooldown-description = La valeur du temps de recharge de la réputation. La valeur par défaut est 5 minutes (300s).
 # max.length: 100
-help-lvlset_rep_mention = Set whether or not the rep member will be mentionned.
+help-lvlset_rep_mention = Définissez si le membre représentant doit être mentionné ou non.
 # max.length: 100
-help-profileset = Change your leveler's profile settings.
+help-profileset = Modifiez les paramètres de profil du leveler.
 # max.length: 100
-help-profileset_show = Shows your current profile settings.
+help-profileset_show = Affiche les paramètres actuels de votre profil.
 # max.length: 100
-help-profileset_background = View available profile backgrounds, and change it.
+help-profileset_background = Consultez les arrière-plans de profil disponibles et modifiez-le.
 # max.length: 100
 help-profileset_color = Définir la couleur secondaire.
 # max.length: 100
@@ -144,36 +144,36 @@ profileset_description-parameter-description-description = La valeur de la descr
 # max.length: 100
 help-profileset_resetrep = Réinitialisez vos points de réputation.
 # max.length: 100
-help-lvlconvert = Convert levels and server settings from other bots to Martine.
-lvlconvert-lock = You cannot migrate data for this server for now because a migration is currently going. Please try again later.
-lvlconvert-fetching = Fetching leaderboard and settings data from { $bot_name }, it may take a while...
-lvlconvert-fetch-nodata = Sorry, but I didn't found any data to migrate.
-lvlconvert-fetch-forbidden = I found data for this server, but it is not public. Please make it public and try again.
-lvlconvert-fetch-failed = Sorry, something went wrong while trying to fetch data from { $bot_name }. Please try again later.
-lvlconvert-embed-title = `{ $server_name }` leveler data migration - { $bot_name }
-lvlconvert-embed-description = Found { $members_count } members with levels data to migrate.
-lvlconvert-embed-serversettings = Server settings
-lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
+help-lvlconvert = Convertir les paramètres niveaux et de serveur d'autres bot vers Martine.
+lvlconvert-lock = Il n'est pas possible pour le moment de migrer les données de ce serveur, car une migration est en cours. Veuillez réessayer plus tard.
+lvlconvert-fetching = Récupération des données du classement et des paramètres depuis { $bot_name }, cela peut prendre un certain temps...
+lvlconvert-fetch-nodata = Désolé, mais je n'ai trouvé aucune donnée à migrer.
+lvlconvert-fetch-forbidden = J'ai trouvé des données concernant ce serveur, mais elles ne sont pas accessibles au public. Veuillez les rendre publiques, puis réessayez.
+lvlconvert-fetch-failed = Désolé, une erreur s'est produite lors de la récupération des données depuis { $bot_name }. Veuillez réessayer plus tard.
+lvlconvert-embed-title = `{ $server_name }` migration des données de Leveler - { $bot_name }
+lvlconvert-embed-description = { $members_count } membres disposant de données de niveaux à migrer ont été trouvés.
+lvlconvert-embed-serversettings = Paramètres du serveur
+lvlconvert-embed-serversettings-exp = **Taux d'Exp :** { $exp_rate}
     **Exp per message:** { $exp_per_message }
 
-lvlconvert-embed-roles = Roles rewards
-lvlconvert-embed-roles-none = No roles rewards set.
+lvlconvert-embed-roles = Récompense de rôles
+lvlconvert-embed-roles-none = Aucune récompense de rôle définie.
 # max.length: 45
-lvlconvert-migrate_members_btn-label = Migrate members
+lvlconvert-migrate_members_btn-label = Transférer les membres
 # max.length: 45
-lvlconvert-migrate_server_settings-btn-label = Migrate server settings
+lvlconvert-migrate_server_settings-btn-label = Transférer les paramètres du serveur
 # max.length: 45
 lvlconvert-migration_modal-title = Confirmation modal
 # max.length: 100
-lvlconvert-migration_modal-placeholder = Type YES to confirm
+lvlconvert-migration_modal-placeholder = Tapez OUI pour confirmer
 # max.length: 45
-lvlconvert-migration_modal-members-label = It'll replace ALL of the current members data
+lvlconvert-migration_modal-members-label = Cela remplacera TOUTES les données des membres actuels
 # max.length: 45
-lvlconvert-migration_modal-server_settings-label = It'll replace ALL of the server settings
-lvlconvert-migration_modal-wrongvalue = Please input "Yes" on the modal to migrate the data.
-lvlconvert-migration_modal-members-success = Successfully migrated `{ $members_count }` members data from { $bot_name } to Martine! { $emoji }
-lvlconvert-migration_modal-server_settings-success = Successfully migrated server settings from { $bot_name } to Martine! { $emoji }
+lvlconvert-migration_modal-server_settings-label = Cela remplacera TOUS les paramètres du serveur
+lvlconvert-migration_modal-wrongvalue = Veuillez saisir « Oui » dans la fenêtre modale pour transférer les données.
+lvlconvert-migration_modal-members-success = Les données des membres `{ $members_count }` ont été transférer avec succès depuis { $bot_name } vers Martine ! { $emoji }
+lvlconvert-migration_modal-server_settings-success = Les paramètres du serveur ont été transférer avec succès depuis { $bot_name } vers Martine ! { $emoji }
 # max.length: 100
-help-lvlconvert_mee6 = Convert levels and server settings from MEE6 to Martine.
+help-lvlconvert_mee6 = Convertir les paramètres de niveau et de serveur de MEE6 vers Martine.
 # max.length: 100
-help-lvlconvert_amaribot = Convert levels and server settings from AmariBot to Martine.
+help-lvlconvert_amaribot = Convertir les paramètres niveaux et de serveur de Amaribot vers Martine.
