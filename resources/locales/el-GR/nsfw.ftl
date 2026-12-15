@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Συγγνώμη, αλλά μπορείτε να
 booru-too-many-tags = Συγγνώμη, αλλά δεν μπορείτε να αναζητήσετε περισσότερες από 30 ετικέτες! { $emoji }
 booru-blocked-tag = Μία από αυτές τις ετικέτες περιέχει μια αποκλεισμένη ετικέτα. Παρακαλώ δοκιμάστε ξανά. { $emoji }
 booru-no-results = Δεν μπόρεσα να βρω αποτελέσματα για αυτές τις ετικέτες. Παρακαλώ προσπαθήστε ξανά. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Το όνομά σας δε θα εμφανίζεται πλέον ως αιτών στα μηνύματα εντολών nsfw.
 unset-anonymous = Το όνομά σας θα εμφανίζεται ως αιτών στα μηνύματα εντολών nsfw.
 auto-no-thread = Το autoporn δεν μπορεί να ενεργοποιηθεί σε threads.
-auto-no-nsfw = Το autoporn μπορεί να ενεργοποιηθεί μόνο σε ένα κανάλι NSFW.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = Χρειάζομαι άδεια ενσωμάτωσης συνδέσμων για να μπορώ να στέλνω μηνύματα autoporn σε αυτό το κανάλι.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Ρύθμιση autoporn για: { $channel }
 auto-setup-description =
     Σημειώσεις:

@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Вибачте, але ви можете шук�
 booru-too-many-tags = Вибачте, але ви не можете шукати більше ніж 30 тегів! { $emoji }
 booru-blocked-tag = Один із цих тегів містить заблокований тег. Будь ласка, спробуйте ще раз. { $emoji }
 booru-no-results = Я не змогла знайти жодного результату для цих тегів. Будь ласка, спробуйте ще раз. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Ваше ім’я більше не відображатиметься як запитувач у повідомленнях команд NSFW.
 unset-anonymous = Ваше ім’я відображатиметься як запитувач у повідомленнях команд NSFW.
 auto-no-thread = Автопорно не можна ввімкнути у гілках.
-auto-no-nsfw = Автопорно можна ввімкнути лише на каналі NSFW.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = Мені потрібні дозволи на вбудовування посилань, щоб мати змогу надсилати автопорно повідомлення в цьому каналі.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Налаштування автопорно для: { $channel }
 auto-setup-description =
     Примітки:

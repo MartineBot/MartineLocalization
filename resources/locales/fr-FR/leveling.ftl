@@ -153,8 +153,8 @@ lvlconvert-fetch-failed = Désolé, une erreur s'est produite lors de la récup�
 lvlconvert-embed-title = `{ $server_name }` migration des données de Leveler - { $bot_name }
 lvlconvert-embed-description = { $members_count } membres disposant de données de niveaux à migrer ont été trouvés.
 lvlconvert-embed-serversettings = Paramètres du serveur
-lvlconvert-embed-serversettings-exp = **Exp rate:** { $exp_rate }
-    { "**" }Exp per message:** { $exp_per_message }
+lvlconvert-embed-serversettings-exp = **Taux d'expérience :** { $exp_rate }
+    { "**" }Expérience/messages :** { $exp_per_message }
 lvlconvert-embed-roles = Récompense de rôles
 lvlconvert-embed-roles-none = Aucune récompense de rôle définie.
 # max.length: 45

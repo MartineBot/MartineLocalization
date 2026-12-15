@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Desculpe, mas você pode procurar por no máximo
 booru-too-many-tags = Desculpe, mas você não pode pesquisar por mais de 30 tags! { $emoji }
 booru-blocked-tag = Uma destas tags contém uma tag bloqueada. Por favor, tente novamente. { $emoji }
 booru-no-results = Não foi possível encontrar nenhum resultado com as tags utilizadas. Por favor, tente novamente. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Seu nome não será mais mostrado como solicitante nas mensagens de comandos nsfw.
 unset-anonymous = Seu nome será mostrado como solicitante nas mensagens de comandos nsfw.
 auto-no-thread = O Autoporn não pode ser ativado em tópicos.
-auto-no-nsfw = Autoporn só pode ser ativado em um canal NSFW.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = Preciso de permissões de incorporação de links para poder enviar mensagens de autoporn neste canal.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Configuração do Autoporn em: { $channel }
 auto-setup-description =
     Notas:

@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Désolé, mais tu ne peux rechercher au maximum 
 booru-too-many-tags = Désolé, mais tu ne peux pas rechercher plus de 30 tags ! { $emoji }
 booru-blocked-tag = L'un de ces tags contient un tag bloqué. Veuillez réessayer. { $emoji }
 booru-no-results = Je n'ai trouvé aucun résultat pour ces tags. Veuillez réessayer. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Ton nom d'utilisateur ne sera plus affiché dans les messages de commandes Nsfw.
 unset-anonymous = Votre nom d'utilisateur sera affiché dans les messages de commandes NSFW.
 auto-no-thread = L'autoporn ne peut pas être activé dans les fils.
-auto-no-nsfw = L'autoporn ne peut être activé que dans un salon NSFW.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = J'ai besoin de la permission "Intégrer des liens" pour pouvoir envoyer des messages autoporn dans ce canal.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Configuration de l'autoporn pour : { $channel }
 auto-setup-description =
     Notes :
@@ -174,7 +178,7 @@ favorite-added =
 favorite-already-exists = Cette image figure déjà dans vos favoris !
 favorite-removed = Image retirée de vos favoris.
 # The answer to the Favorite button on a picture the staff removed from Martine (it can no longer be saved).
-favorite-picture-removed = This picture was removed.
+favorite-picture-removed = Cette image a été retirée.
 favorite-limit-reached =
     Vous avez atteint le nombre maximal de favoris ({ $limit }) ! Supprimez-en pour en ajouter d'autres.
     Passez à la version Premium pour profiter d'un nombre illimité de favoris : { $premium_url }

@@ -158,3 +158,55 @@ join-language-placeholder-private = La langue de Martine sur { $server }
 # The private answers to a pick. $language will be the language's name, $server the server's name.
 join-language-changed-private = Martine parle maintenant { $language } sur { $server}.
 join-language-same-private = Martine parle déjà { $language } sur { $server}.
+
+## The 18+ setup (first hour, Dec 2026): the welcome card's part, the answers of its button, the
+## message an 18+ command gets outside an age-restricted channel, and the first message Martine
+## posts in a channel she set up. Say "18+" and "age-restricted" only: no other word for it.
+
+age-welcome-title = Here for the 18+ commands?
+age-welcome-line = They only work in an age-restricted channel.
+# max.length: 80
+age-welcome-cta = Set up an 18+ channel
+# $link will be the tutorial's address.
+age-not-allowed = Only people who can manage channels can do this. Ask one of them, or [see how it is done]({ $link }).
+# $channel will be a channel mention.
+age-already = You already have one: { $channel }. The 18+ commands work there.
+age-pick-lead = Which channel is for 18+ content?
+# max.length: 150
+age-pick-placeholder = Pick a channel
+# max.length: 80
+age-pick-create = Create #nsfw (a new channel)
+# $channel will be a channel mention.
+age-created = Done. { $channel } is ready: the 18+ commands work there.
+age-marked = Done. { $channel } is now age-restricted: the 18+ commands work there.
+# $link will be the tutorial's address.
+age-bot-missing = Martine needs the Manage Channels permission to do this. Grant it, or [see how it is done]({ $link }).
+age-failed = Martine couldn't change that channel. Try again, or [see how it is done]({ $link }).
+# The reason written in the server's audit log. $user will be a name, $id a Discord id.
+age-audit-reason = 18+ channel set up by { $user } ({ $id })
+age-lock-title = This command needs an age-restricted channel.
+age-lock-setup = Discord only allows 18+ content there.
+# $channel will be a channel mention.
+age-lock-has = Use it in { $channel }.
+age-lock-ask = Ask someone who manages this server to set one up.
+# max.length: 80
+age-lock-create = Create an 18+ channel
+# max.length: 80
+age-lock-use = Use this channel
+# max.length: 80
+age-lock-how = How it works
+age-here = This channel is age-restricted: the 18+ commands work here.
+age-starter-title = This channel is ready for the 18+ commands.
+# $command will be a command, for example /nsfw.
+age-starter-nsfw = { $command } posts one picture. Its menu holds every category.
+age-starter-autoporn = { $command } posts pictures here on its own, one every 5 minutes.
+age-starter-help = { $command } lists everything else she can do.
+# max.length: 80
+age-starter-autoporn-cta = Set up Autoporn here
+# max.length: 80
+age-starter-dashboard = Autoporn on the dashboard
+age-starter-foot = Only members Discord knows to be adults can see this channel.
+# Sent in private to someone whose command Martine could not answer. $channel will be a channel mention, $server the server's name.
+cannot-answer-here = I can't answer in { $channel } on { $server }: I'm missing the Send Messages permission there.
+# The private answer to a slash command the person may not use.
+slash-missing-permissions = You don't have the permissions this command needs.

@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Üzgünüz, ancak en fazla 10 etiket için arama
 booru-too-many-tags = Üzgünüz, ancak 30'dan fazla etiket için arama yapamazsınız! { $emoji }
 booru-blocked-tag = Bu etiketlerden biri engellenmiş bir etiket içeriyor. Lütfen tekrar deneyin. { $emoji }
 booru-no-results = Bu etiketler için herhangi bir sonuç bulamadım. Lütfen tekrar deneyin. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Adınız artık NSFW komut mesajlarında istek sahibi olarak gösterilmeyecek.
 unset-anonymous = Adınız artık NSFW komut mesajlarında istek sahibi olarak gösterilecek.
 auto-no-thread = Alt başlıklarda otomatik porno etkinleştirilemez.
-auto-no-nsfw = Otomatik porno yalnızca NSFW kanalında etkinleştirilebilir.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = Bu kanala otomatik porno mesajları gönderebilmek için bağlantı izinlerine ihtiyacım var.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Autoporn kurulumu için: { $channel }
 auto-setup-description =
     Notlar:

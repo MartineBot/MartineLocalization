@@ -58,11 +58,15 @@ booru-too-many-tags-nopremium = Sowwy, but you c-can seawch fow maximum 10 tags?
 booru-too-many-tags = Sowwy, but you cannyot seawch fow mowe than 30 tags?!! { $emoji }
 booru-blocked-tag = O-Onye of these tags contains a bwocked tag. Pwease twy again. { $emoji }
 booru-no-results = I couwdn't find any wesuwts fow these tags. Pwease twy again. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 set-anonymous = Y-Y-Youw nyame wiww nyo wongew be shown as wequestew in nsfw commands messages.
 unset-anonymous = Y-Y-Youw nyame wiww be shown as wequestew in nsfw commands messages.
 auto-no-thread = Autopown cannyot be enyabwed in thweads.
-auto-no-nsfw = Autopown c-can onwy be enyabwed in a NSFW channyew.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = I nyeed embed winks pewmissions t-to be abwe t-to send autopown messages in this channyew.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Autopown setup for: { $channel }
 auto-setup-description =
     Nyotes:
