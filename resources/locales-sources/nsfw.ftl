@@ -304,6 +304,7 @@ auto-setup-count-on = channel { $count } of { $limit }
 auto-setup-count-off = { $count } of { $limit } channels used
 auto-setup-silver-line = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. First { $days } days free.
 auto-setup-silver-line-no-trial = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. { $price } a month.
+# max.length: 80
 auto-setup-see-premium = See Premium
 footer-support = Support server
 footer-silver = Silver
