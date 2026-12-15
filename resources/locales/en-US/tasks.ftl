@@ -21,15 +21,19 @@ premium-end-owner-body-grant = Alerts over the free limit are paused (the oldest
 ## Upsells and tips
 weekly-tip-title = Make this channel yours.
 weekly-tip-text = `/autoporn` here picks the categories this channel gets.
+# max.length: 80
 weekly-tip-btn = Autoporn on the dashboard
 weekly-support-title = A question, an idea, a picture that should not be here?
 weekly-support-text = People answer in the support server.
+# max.length: 80
 weekly-support-btn = Join the support server
 weekly-premium-title = Want more from Autoporn?
 weekly-premium-text = Silver posts at the pace you choose, up to { $amount } pictures at a time, in up to { $channels } channels.
 weekly-price = { $price } a month.
 weekly-price-trial = { $price } a month, first { $days } days free.
+# max.length: 80
 weekly-premium-btn-try = Try Silver free for { $days } days
+# max.length: 80
 weekly-premium-btn-see = See Silver
 # Posted in a channel Autoporn was switched off in because the server is over its limit. $limit is the server's limit, $url the Premium page.
 cleanup-limit-notice = ⚠️ Autoporn was disabled in this channel because this server can have { $limit } Autoporn channels, and it had more. It keeps its { $limit } oldest ones.

@@ -220,9 +220,13 @@ upsell-price = { $price } a month.
 upsell-price-trial = { $price } a month, first { $days } days free.
 upsell-price-from = From { $price } a month.
 upsell-price-from-trial = From { $price } a month, first { $days } days free.
+# max.length: 80
 upsell-btn-try = Try Silver free for { $days } days
+# max.length: 80
 upsell-btn-see-silver = See Silver
+# max.length: 80
 upsell-btn-see = See Premium
+# max.length: 80
 upsell-btn-support = Ask in the support server
 upsell-autoporn-title = This server has its { $count } Autoporn channels.
 upsell-autoporn-silver = Silver raises it to { $limit }, and lets you choose how often pictures are posted and how many at a time.

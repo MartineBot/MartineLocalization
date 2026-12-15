@@ -79,6 +79,9 @@ premium-card-adds-extras = Starboard and Leveling extras
 premium-card-adds-identity = Her own avatar, banner and bio on this server
 premium-card-price = { $price } a month.
 premium-card-price-trial = { $price } a month, first { $days } days free.
+# max.length: 80
 premium-card-btn-try = Try Silver free for { $days } days
+# max.length: 80
 premium-card-btn-see-silver = See Silver
+# max.length: 80
 premium-card-btn-link = I already pay: link my Patreon
