@@ -620,3 +620,8 @@ sb-milestone-announcement = { "🎉" } **บรรลุความสำเร
 
 # max.length: 80
 sb-jump-to-message = วาร์ปไปยังข้อความ / ลิงก์ข้อความ
+
+## Upsells and tips
+
+# max.length: 80
+sb-info-btn-premium = See Premium

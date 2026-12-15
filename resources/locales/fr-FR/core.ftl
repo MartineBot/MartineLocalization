@@ -163,50 +163,92 @@ join-language-same-private = Martine parle déjà { $language } sur { $server}.
 ## message an 18+ command gets outside an age-restricted channel, and the first message Martine
 ## posts in a channel she set up. Say "18+" and "age-restricted" only: no other word for it.
 
-age-welcome-title = Here for the 18+ commands?
-age-welcome-line = They only work in an age-restricted channel.
+age-welcome-title = Vous êtes ici pour les commandes réservées aux plus de 18 ans ?
+age-welcome-line = Ils ne fonctionnent que dans une chaine restreint par âge.
 # max.length: 80
-age-welcome-cta = Set up an 18+ channel
+age-welcome-cta = Configurer une chaîne de plus de 18+
 # $link will be the tutorial's address.
-age-not-allowed = Only people who can manage channels can do this. Ask one of them, or [see how it is done]({ $link }).
+age-not-allowed = Seules les personnes habilitées à gérer des chaînes peuvent le faire. Demandez à l'une d'entre elles, ou [découvrez comment procéder]({ $link }).
 # $channel will be a channel mention.
-age-already = You already have one: { $channel }. The 18+ commands work there.
-age-pick-lead = Which channel is for 18+ content?
+age-already = Tu en as déjà un : { $channel }. Les commandes réservées aux plus de 18 ans y fonctionnent.
+age-pick-lead = Quelle chaîne diffuse des contenus réservés aux plus de 18 ans ?
 # max.length: 150
-age-pick-placeholder = Pick a channel
+age-pick-placeholder = Choisissez une chaîne
 # max.length: 80
-age-pick-create = Create #nsfw (a new channel)
+age-pick-create = Créer #nsfw (une nouvelle chaîne)
 # $channel will be a channel mention.
-age-created = Done. { $channel } is ready: the 18+ commands work there.
-age-marked = Done. { $channel } is now age-restricted: the 18+ commands work there.
+age-created = C'est fait. { $channel } est prêt : les commandes réservées aux plus de 18 ans y fonctionnent.
+age-marked = C'est fait. { $channel } est désormais soumis à une restriction d'âge : les commandes réservées aux plus de 18 ans y fonctionnent.
 # $link will be the tutorial's address.
-age-bot-missing = Martine needs the Manage Channels permission to do this. Grant it, or [see how it is done]({ $link }).
-age-failed = Martine couldn't change that channel. Try again, or [see how it is done]({ $link }).
+age-bot-missing = Martine a besoin de l'autorisation « Gérer les chaînes » pour effectuer cette opération. Accordez-la-lui ou [découvrez comment procéder]({ $link }).
+age-failed = Martine n'arrivait pas à changer de chaîne. Réessayez, ou [découvrez comment faire]({ $link }).
 # The reason written in the server's audit log. $user will be a name, $id a Discord id.
-age-audit-reason = 18+ channel set up by { $user } ({ $id })
-age-lock-title = This command needs an age-restricted channel.
-age-lock-setup = Discord only allows 18+ content there.
+age-audit-reason = Chaîne réservée aux plus de 18 ans créée par { $user } ({ $id })
+age-lock-title = Cette commande nécessite un canal soumis à une restriction d'âge.
+age-lock-setup = Discord n'autorise que les contenus réservés aux plus de 18 ans.
 # $channel will be a channel mention.
-age-lock-has = Use it in { $channel }.
-age-lock-ask = Ask someone who manages this server to set one up.
+age-lock-has = Utilisez-le dans { $channel }.
+age-lock-ask = Demandez à une personne chargée de la gestion de ce serveur de en créer un.
 # max.length: 80
-age-lock-create = Create an 18+ channel
+age-lock-create = Créer une chaîne réservée aux plus de 18 ans
 # max.length: 80
-age-lock-use = Use this channel
+age-lock-use = Utilisez cette chaîne
 # max.length: 80
-age-lock-how = How it works
-age-here = This channel is age-restricted: the 18+ commands work here.
-age-starter-title = This channel is ready for the 18+ commands.
+age-lock-how = Comment ça marche
+age-here = Cette chaîne est soumise à une restriction d'âge : les commandes « 18+ » fonctionnent ici.
+age-starter-title = Cette chaine est prête pour les commandes de plus de 18+.
 # $command will be a command, for example /nsfw.
-age-starter-nsfw = { $command } posts one picture. Its menu holds every category.
-age-starter-autoporn = { $command } posts pictures here on its own, one every 5 minutes.
-age-starter-help = { $command } lists everything else she can do.
+age-starter-nsfw = { $command } publie une photo. Son menu regroupe toutes les catégories.
+age-starter-autoporn = { $command } publie automatiquement des photos ici, à raison d'une toutes les 5 minutes.
+age-starter-help = { $command } répertorie tout ce qu'elle sait faire d'autre.
 # max.length: 80
-age-starter-autoporn-cta = Set up Autoporn here
+age-starter-autoporn-cta = Configurez Autoporn ici
 # max.length: 80
-age-starter-dashboard = Autoporn on the dashboard
-age-starter-foot = Only members Discord knows to be adults can see this channel.
+age-starter-dashboard = Autoporn sur le tableau de bord
+age-starter-foot = Seuls les membres que Discord identifie comme étant majeurs peuvent accéder à ce canal.
 # Sent in private to someone whose command Martine could not answer. $channel will be a channel mention, $server the server's name.
-cannot-answer-here = I can't answer in { $channel } on { $server }: I'm missing the Send Messages permission there.
+cannot-answer-here = Je ne peux pas répondre sur { $channel } via { $server } : je ne dispose pas de l'autorisation « Envoyer des messages » sur ce site.
 # The private answer to a slash command the person may not use.
-slash-missing-permissions = You don't have the permissions this command needs.
+slash-missing-permissions = Vous ne disposez pas des autorisations requises pour exécuter cette commande.
+
+## Upsells and tips
+
+upsell-price = { $price } a month.
+upsell-price-trial = { $price } a month, first { $days } days free.
+upsell-price-from = From { $price } a month.
+upsell-price-from-trial = From { $price } a month, first { $days } days free.
+# max.length: 80
+upsell-btn-try = Try Silver free for { $days } days
+# max.length: 80
+upsell-btn-see-silver = See Silver
+# max.length: 80
+upsell-btn-see = Voir Premium
+# max.length: 80
+upsell-btn-support = Ask in the support server
+upsell-autoporn-title = This server has its { $count } Autoporn channels.
+upsell-autoporn-silver = Silver raises it to { $limit }, and lets you choose how often pictures are posted and how many at a time.
+upsell-autoporn-gold = Gold raises it to { $limit }.
+upsell-alerts-title = This server has its { $count } alerts.
+upsell-alerts-silver = Silver raises it to { $silver }, Gold to { $gold }.
+upsell-alerts-gold = Gold raises it to { $limit }.
+upsell-tags-title = A search takes up to { $count } tags.
+upsell-tags-text = With Premium it takes { $limit }. From { $person_price } a month for you, or { $server_price } for the whole server.
+upsell-favourites-title = You have your { $count } favourites.
+upsell-favourites-text = With Premium there is no limit. From { $price } a month.
+upsell-command-title = { $command } is part of { $tier }.
+upsell-command-server-text = { $tier } also raises this server's limits and adds extras to Starboard and Leveling.
+upsell-command-starboard-text = { $tier } also adds role filters, milestones and your own styling to Starboard.
+upsell-command-person-text = From { $price } a month for you.
+upsell-delay-title = Choosing the delay is part of Silver.
+upsell-amount-title = Choosing the amount is part of Silver.
+upsell-panel-lock-text = Silver posts at the pace you choose, from every { $fastest } minutes to once an hour, up to { $amount } pictures at a time, in up to { $channels } channels.
+tip-favourites = Tip: the heart under a picture keeps it in your favourites.
+tip-favourites-list = Tip: { $command } shows the pictures you kept.
+tip-autoporn = Tip: { $command } posts pictures in a channel on its own.
+tip-slash = Tip: this command also works as { $command }.
+tip-dashboard = Tip: every setting is also on [the dashboard]({ $url }).
+tip-support = Tip: stuck, or an idea for her? People answer in [the support server]({ $url }).
+tip-premium-tags = Tip: with [Premium]({ $url }) a search takes { $limit } tags instead of { $free }. From { $price } a month.
+tip-premium-favourites = Tip: with [Premium]({ $url }) your favourites have no limit. From { $price } a month.
+tip-premium-silver = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month, first { $days } days free.
+tip-premium-silver-no-trial = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month.

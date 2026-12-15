@@ -620,3 +620,8 @@ sb-milestone-announcement = { "🎉" } **Une étape importante franchie !**
 
 # max.length: 80
 sb-jump-to-message = Aller au message
+
+## Upsells and tips
+
+# max.length: 80
+sb-info-btn-premium = Voir Premium

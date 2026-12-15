@@ -292,3 +292,56 @@ realbooru-parameter-search_tags-description = Palavras-chave para pesquisar imag
 realbooru-parameter-amount-description = A quantidade de imagens a enviar.
 # max.length: 100
 realbooru-parameter-private-description = Defina como True e o comando ficará visível apenas para você.
+
+## Upsells and tips
+
+auto-setup-count-on = channel { $count } of { $limit }
+auto-setup-count-off = { $count } of { $limit } channels used
+auto-setup-silver-line = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. First { $days } days free.
+auto-setup-silver-line-no-trial = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. { $price } a month.
+# max.length: 80
+auto-setup-see-premium = See Premium
+footer-support = Support server
+footer-silver = Silver
+footer-premium-pitch = no limit on favourites, { $tags } tags in a search
+footer-silver-pitch = your own pace, up to { $amount } pictures at a time
+footer-support-pitch = help, news and giveaways
+
+## Answers to the heart and the thumbs under a picture
+
+# The first line of the answer when the heart under a picture saved it.
+press-saved = Saved. ❤️
+# $count is how many favourites the person has with this one, $limit how many they can keep without Premium, $command the command /nsfwfavorites.
+press-saved-count = That's { $count } of your { $limit } favourites. { $command } shows them.
+# Read by a person with Premium, who has no limit. $command is the command /nsfwfavorites.
+press-saved-premium = { $command } shows what you kept.
+# $command is the command /nsfw.
+press-command = { $command } gets you a picture from the category you choose.
+# $url is the support server's invite. Keep the square brackets and the parentheses: they make "the support server" a link.
+press-support = A picture that should not be here, or an idea for her? People answer in [the support server]({ $url }).
+# $count and $limit as in press-saved-count; $price is Premium's monthly price for one person.
+press-near-limit = That's { $count } of your { $limit } favourites. With Premium there is no limit, from { $price } a month.
+# max.length: 80
+press-btn-see-premium = See Premium
+# The first line of the answer when the thumb up under a picture was pressed.
+press-liked = Liked. 👍
+# $command is the command /nsfwlikes.
+press-liked-list = { $command } shows the pictures you liked.
+# $command is the command /nsfwleaderboard.
+press-liked-board = { $command } shows what people liked most.
+# The first line of the answer when the thumb down under a picture was pressed.
+press-disliked = Noted. 👎
+# $label is the report button's label exactly as it shows under that picture.
+press-disliked-report = Should it not be here at all? "{ $label }" under the picture sends it to the staff.
+# The first line when a person who had disliked a picture now likes it.
+press-changed-to-like = You changed your vote to a like!
+# The first line when a person who had liked a picture now dislikes it.
+press-changed-to-dislike = You changed your vote to a dislike.
+
+## Liked this week
+
+# The title of a weekly post of three pictures people liked, posted in an Autoporn channel.
+liked-title = Liked this week
+liked-text = Three pictures people gave a thumb up this week.
+# The small line under that post.
+liked-small = 👍 under a picture puts it in next week's draw.

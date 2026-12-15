@@ -210,3 +210,45 @@ age-starter-foot = Only members Discord knows to be adults can see this channel.
 cannot-answer-here = I can't answer in { $channel } on { $server }: I'm missing the Send Messages permission there.
 # The private answer to a slash command the person may not use.
 slash-missing-permissions = You don't have the permissions this command needs.
+
+## Upsells and tips
+
+upsell-price = { $price } a month.
+upsell-price-trial = { $price } a month, first { $days } days free.
+upsell-price-from = From { $price } a month.
+upsell-price-from-trial = From { $price } a month, first { $days } days free.
+# max.length: 80
+upsell-btn-try = Try Silver free for { $days } days
+# max.length: 80
+upsell-btn-see-silver = See Silver
+# max.length: 80
+upsell-btn-see = See Premium
+# max.length: 80
+upsell-btn-support = Ask in the support server
+upsell-autoporn-title = This server has its { $count } Autoporn channels.
+upsell-autoporn-silver = Silver raises it to { $limit }, and lets you choose how often pictures are posted and how many at a time.
+upsell-autoporn-gold = Gold raises it to { $limit }.
+upsell-alerts-title = This server has its { $count } alerts.
+upsell-alerts-silver = Silver raises it to { $silver }, Gold to { $gold }.
+upsell-alerts-gold = Gold raises it to { $limit }.
+upsell-tags-title = A search takes up to { $count } tags.
+upsell-tags-text = With Premium it takes { $limit }. From { $person_price } a month for you, or { $server_price } for the whole server.
+upsell-favourites-title = You have your { $count } favourites.
+upsell-favourites-text = With Premium there is no limit. From { $price } a month.
+upsell-command-title = { $command } is part of { $tier }.
+upsell-command-server-text = { $tier } also raises this server's limits and adds extras to Starboard and Leveling.
+upsell-command-starboard-text = { $tier } also adds role filters, milestones and your own styling to Starboard.
+upsell-command-person-text = From { $price } a month for you.
+upsell-delay-title = Choosing the delay is part of Silver.
+upsell-amount-title = Choosing the amount is part of Silver.
+upsell-panel-lock-text = Silver posts at the pace you choose, from every { $fastest } minutes to once an hour, up to { $amount } pictures at a time, in up to { $channels } channels.
+tip-favourites = Tip: the heart under a picture keeps it in your favourites.
+tip-favourites-list = Tip: { $command } shows the pictures you kept.
+tip-autoporn = Tip: { $command } posts pictures in a channel on its own.
+tip-slash = Tip: this command also works as { $command }.
+tip-dashboard = Tip: every setting is also on [the dashboard]({ $url }).
+tip-support = Tip: stuck, or an idea for her? People answer in [the support server]({ $url }).
+tip-premium-tags = Tip: with [Premium]({ $url }) a search takes { $limit } tags instead of { $free }. From { $price } a month.
+tip-premium-favourites = Tip: with [Premium]({ $url }) your favourites have no limit. From { $price } a month.
+tip-premium-silver = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month, first { $days } days free.
+tip-premium-silver-no-trial = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month.

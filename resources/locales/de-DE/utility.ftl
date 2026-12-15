@@ -55,3 +55,24 @@ premium-server-activated =
     Sie können nun alle Premium-Funktionen auf diesem Server nutzen. Danke, dass Sie Martine unterstützen! { $emoji }
 premium-server-remove-not-active = Premium ist auf diesem Server nicht aktiviert.
 premium-server-removed = Erfolgreich Premium von diesem Server entfernt!
+
+## Upsells and tips
+
+premium-card-title = Premium
+premium-card-you-none = You: not active.
+premium-card-you = You: { $tier }, since { $since }.
+premium-card-server-free = { $server }: Free.
+premium-card-server = { $server }: { $tier }, since { $since }.
+premium-card-adds-title = What Silver adds to { $server }
+premium-card-adds-autoporn = { $channels } Autoporn channels, at the pace you choose
+premium-card-adds-alerts = { $silver } alerts instead of { $free }
+premium-card-adds-extras = Starboard and Leveling extras
+premium-card-adds-identity = Her own avatar, banner and bio on this server
+premium-card-price = { $price } a month.
+premium-card-price-trial = { $price } a month, first { $days } days free.
+# max.length: 80
+premium-card-btn-try = Try Silver free for { $days } days
+# max.length: 80
+premium-card-btn-see-silver = See Silver
+# max.length: 80
+premium-card-btn-link = I already pay: link my Patreon

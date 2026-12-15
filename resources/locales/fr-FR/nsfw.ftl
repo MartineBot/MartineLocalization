@@ -59,14 +59,14 @@ booru-too-many-tags = Désolé, mais tu ne peux pas rechercher plus de 30 tags !
 booru-blocked-tag = L'un de ces tags contient un tag bloqué. Veuillez réessayer. { $emoji }
 booru-no-results = Je n'ai trouvé aucun résultat pour ces tags. Veuillez réessayer. { $emoji }
 # $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
-send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
-send-failed = I couldn't post the picture. Try again in a moment.
+send-missing-perms = Je n'ai pas pu publier la photo ici. Il me manque { $permissions } sur cette chaîne.
+send-failed = Je n'ai pas réussi à publier la photo. Réessayez dans quelques instants.
 set-anonymous = Ton nom d'utilisateur ne sera plus affiché dans les messages de commandes Nsfw.
 unset-anonymous = Votre nom d'utilisateur sera affiché dans les messages de commandes NSFW.
 auto-no-thread = L'autoporn ne peut pas être activé dans les fils.
-auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
+auto-no-nsfw = L'autoporn ne peut être activé que dans un salon NSFW.
 auto-no-perms = J'ai besoin de la permission "Intégrer des liens" pour pouvoir envoyer des messages autoporn dans ce canal.
-auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
+auto-not-allowed = Autoporn est géré par des personnes capables d'assurer la gestion de ce serveur. Adressez-vous à l'une d'entre elles.
 auto-setup-title = Configuration de l'autoporn pour : { $channel }
 auto-setup-description =
     Notes :
@@ -294,3 +294,56 @@ realbooru-parameter-search_tags-description = Mots-clés pour la recherche d'ima
 realbooru-parameter-amount-description = Le nombre d'images à envoyer.
 # max.length: 100
 realbooru-parameter-private-description = Définir à "True" et la commande ne sera visible que pour vous.
+
+## Upsells and tips
+
+auto-setup-count-on = channel { $count } of { $limit }
+auto-setup-count-off = { $count } of { $limit } channels used
+auto-setup-silver-line = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. First { $days } days free.
+auto-setup-silver-line-no-trial = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. { $price } a month.
+# max.length: 80
+auto-setup-see-premium = Voir Premium
+footer-support = Support server
+footer-silver = Silver
+footer-premium-pitch = no limit on favourites, { $tags } tags in a search
+footer-silver-pitch = your own pace, up to { $amount } pictures at a time
+footer-support-pitch = help, news and giveaways
+
+## Answers to the heart and the thumbs under a picture
+
+# The first line of the answer when the heart under a picture saved it.
+press-saved = Saved. ❤️
+# $count is how many favourites the person has with this one, $limit how many they can keep without Premium, $command the command /nsfwfavorites.
+press-saved-count = That's { $count } of your { $limit } favourites. { $command } shows them.
+# Read by a person with Premium, who has no limit. $command is the command /nsfwfavorites.
+press-saved-premium = { $command } shows what you kept.
+# $command is the command /nsfw.
+press-command = { $command } gets you a picture from the category you choose.
+# $url is the support server's invite. Keep the square brackets and the parentheses: they make "the support server" a link.
+press-support = A picture that should not be here, or an idea for her? People answer in [the support server]({ $url }).
+# $count and $limit as in press-saved-count; $price is Premium's monthly price for one person.
+press-near-limit = That's { $count } of your { $limit } favourites. With Premium there is no limit, from { $price } a month.
+# max.length: 80
+press-btn-see-premium = Voir Premium
+# The first line of the answer when the thumb up under a picture was pressed.
+press-liked = Liked. 👍
+# $command is the command /nsfwlikes.
+press-liked-list = { $command } shows the pictures you liked.
+# $command is the command /nsfwleaderboard.
+press-liked-board = { $command } shows what people liked most.
+# The first line of the answer when the thumb down under a picture was pressed.
+press-disliked = Noted. 👎
+# $label is the report button's label exactly as it shows under that picture.
+press-disliked-report = Should it not be here at all? "{ $label }" under the picture sends it to the staff.
+# The first line when a person who had disliked a picture now likes it.
+press-changed-to-like = You changed your vote to a like!
+# The first line when a person who had liked a picture now dislikes it.
+press-changed-to-dislike = You changed your vote to a dislike.
+
+## Liked this week
+
+# The title of a weekly post of three pictures people liked, posted in an Autoporn channel.
+liked-title = Liked this week
+liked-text = Three pictures people gave a thumb up this week.
+# The small line under that post.
+liked-small = 👍 under a picture puts it in next week's draw.
