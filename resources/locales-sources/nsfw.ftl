@@ -67,7 +67,7 @@ set-anonymous = Your name will no longer be shown as requester in nsfw commands 
 unset-anonymous = Your name will be shown as requester in nsfw commands messages.
 
 auto-no-thread = Autoporn cannot be enabled in threads.
-auto-no-nsfw = Autoporn can only be enabled in a NSFW channel.
+auto-no-nsfw = Autoporn can only be enabled in an age-restricted channel.
 auto-no-perms = I need embed links permissions to be able to send autoporn messages in this channel.
 auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Autoporn setup for: { $channel }
