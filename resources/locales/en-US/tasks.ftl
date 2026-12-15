@@ -35,6 +35,24 @@ weekly-price-trial = { $price } a month, first { $days } days free.
 weekly-premium-btn-try = Try Silver free for { $days } days
 # max.length: 80
 weekly-premium-btn-see = See Silver
+weekly-tip-heart-title = Keep the ones you like.
+# $favourites is the command /nsfwfavorites.
+weekly-tip-heart-text = The heart under a picture saves it for you. { $favourites } shows what you kept.
+weekly-tip-kept-title = See what you kept.
+# $favourites is the command /nsfwfavorites, $likes the command /nsfwlikes.
+weekly-tip-kept-text = { $favourites } shows the pictures you saved, { $likes } the ones you liked.
+# $limit is how many Autoporn channels a server without Premium can have.
+weekly-premium-limit-title = This server uses its { $limit } Autoporn channels.
+# $channels is Silver's number of Autoporn channels, $amount the most pictures Silver posts at a time. A price sentence follows it.
+weekly-premium-limit-text = Silver gives it { $channels }, at the pace you choose, up to { $amount } pictures at a time.
+weekly-vote-title = Like having her here?
+weekly-vote-text = A vote takes a few seconds and helps other servers find her.
+# Added after the vote card's text only in a server where Leveling is on. $percent is how much more XP a vote gives, $hours how long that lasts.
+weekly-vote-xp = It also gives you { $percent }% more XP for { $hours } hours.
+# max.length: 80
+weekly-vote-btn-topgg = Vote on top.gg
+# max.length: 80
+weekly-vote-btn-dbl = Vote on Discord Bot List
 # Posted in a channel Autoporn was switched off in because the server is over its limit. $limit is the server's limit, $url the Premium page.
 cleanup-limit-notice = ⚠️ Autoporn was disabled in this channel because this server can have { $limit } Autoporn channels, and it had more. It keeps its { $limit } oldest ones.
     This happens when a server's Premium ends or moves to a lower tier.
