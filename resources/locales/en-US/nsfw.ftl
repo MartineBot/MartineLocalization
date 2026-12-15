@@ -59,6 +59,9 @@ booru-too-many-tags-nopremium = Sorry, but you can search for maximum 10 tags! O
 booru-too-many-tags = Sorry, but you cannot search for more than 30 tags! { $emoji }
 booru-blocked-tag = One of these tags contains a blocked tag. Please try again. { $emoji }
 booru-no-results = I couldn't find any results for these tags. Please try again. { $emoji }
+# $permissions will be a list of Discord permission names, for example "Embed Links and Attach Files".
+send-missing-perms = I couldn't post the picture here. I'm missing { $permissions } in this channel.
+send-failed = I couldn't post the picture. Try again in a moment.
 
 set-anonymous = Your name will no longer be shown as requester in nsfw commands messages.
 unset-anonymous = Your name will be shown as requester in nsfw commands messages.
@@ -66,6 +69,7 @@ unset-anonymous = Your name will be shown as requester in nsfw commands messages
 auto-no-thread = Autoporn cannot be enabled in threads.
 auto-no-nsfw = Autoporn can only be enabled in a NSFW channel.
 auto-no-perms = I need embed links permissions to be able to send autoporn messages in this channel.
+auto-not-allowed = Autoporn is set up by people who can manage this server. Ask one of them.
 auto-setup-title = Autoporn setup for: { $channel }
 auto-setup-description = Notes:
     - The category called "random" is images of *all* available categories. It is the one selected by default. If you select a specific category it will get removed.
