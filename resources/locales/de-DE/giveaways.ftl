@@ -42,6 +42,8 @@ giveaway-no-winners = Niemand hat gewonnen
 giveaway-btn-label = An Giveaway teilnehmen ({ $entries } Einträge)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } Einträge
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Dieser Button ist derzeit auf Abklingzeit, bitte versuche es später erneut.
 giveaway-btn-removed = Deine Teilnahme wurde erfolgreich aus diesem Giveaway entfernt! { $emoji }
 giveaway-btn-fail-role-any = Du musst mindestens eine der folgenden Rollen haben, um an diesem Giveaway teilnehmen zu können: { $roles }

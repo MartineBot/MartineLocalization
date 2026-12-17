@@ -43,6 +43,8 @@ giveaway-no-winners = Nadie ganó
 giveaway-btn-label = Participa en el sorteo ({ $entries } inscripciones)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } inscripciones
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Este botón está en enfriamiento, por favor inténtalo de nuevo más tarde.
 giveaway-btn-removed = ¡Se eliminó exitosamente tu participación de este sorteo! { $emoji }
 giveaway-btn-fail-role-any = Necesitas tener al menos uno de los siguientes roles para participar en este sorteo: { $roles }

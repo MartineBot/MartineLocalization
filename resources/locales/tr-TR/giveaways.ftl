@@ -42,6 +42,8 @@ giveaway-no-winners = Kimse kazanamadı
 giveaway-btn-label = Çekilişe katılın ({ $entries } girişler)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } girişler
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Bu buton beklemede, lütfen daha sonra tekrar deneyin.
 giveaway-btn-removed = Girişiniz bu çekilişten başarıyla kaldırıldı! { $emoji }
 giveaway-btn-fail-role-any = Bu çekilişe katılmak için aşağıdaki rollerden en az birine sahip olmanız gerekir: { $roles }

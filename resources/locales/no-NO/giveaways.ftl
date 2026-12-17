@@ -42,6 +42,8 @@ giveaway-no-winners = Ingen vant
 giveaway-btn-label = Delta giveaway ({ $entries } deltat)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } deltat
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Denne knappen er på nedkjøling, vennligst prøv igjen senere.
 giveaway-btn-removed = Vellykket fjernet deg fra denne giveawayen! { $emoji }
 giveaway-btn-fail-role-any = You need to have at least one of the following roles to enter this giveaway: { $roles }

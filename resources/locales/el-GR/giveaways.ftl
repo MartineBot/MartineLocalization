@@ -42,6 +42,8 @@ giveaway-no-winners = Κανείς δεν κέρδισε
 giveaway-btn-label = Μπείτε στο giveaway ({ $entries } είσοδοι)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } είσοδοι
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Αυτό το κουμπί είναι σε επαναφόρτιση, παρακαλώ προσπαθήστε ξανά αργότερα.
 giveaway-btn-removed = Αφαιρέθηκε επιτυχώς η συμμετοχή σας από αυτό το giveaway! { $emoji }
 giveaway-btn-fail-role-any = Πρέπει να έχετε τουλάχιστον έναν από τους ακόλουθους ρόλους για να μπείτε σε αυτό το giveaway: { $roles }

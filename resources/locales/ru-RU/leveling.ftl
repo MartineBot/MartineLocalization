@@ -19,6 +19,8 @@ help-reptop = Shows top 10 of rep of this server.
 top-image-failed = Извините, при попытке получить изображение сервера что-то пошло не так. Пожалуйста, повторите попытку позже. { $emoji }
 lvltop-nodata = Похоже, что, ни один из участников не получил опыта в Martine. { $emoji }
 lvltop-lb = { $server } уровень лидеров
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = Вы занимаете топ #{ $rank } на этом сервере
 top-member-norank = Вы еще не заняли ранг на сервере
 reptop-nodata = Похоже, что, ни один из участников не получил репутацию в Martine. { $emoji }

@@ -59,20 +59,20 @@ premium-server-removed = Suppression réussie de Premium sur ce serveur !
 ## Upsells and tips
 
 premium-card-title = Premium
-premium-card-you-none = You: not active.
-premium-card-you = You: { $tier }, since { $since }.
-premium-card-server-free = { $server }: Free.
-premium-card-server = { $server }: { $tier }, since { $since }.
-premium-card-adds-title = What Silver adds to { $server }
-premium-card-adds-autoporn = { $channels } Autoporn channels, at the pace you choose
-premium-card-adds-alerts = { $silver } alerts instead of { $free }
-premium-card-adds-extras = Starboard and Leveling extras
-premium-card-adds-identity = Her own avatar, banner and bio on this server
-premium-card-price = { $price } a month.
-premium-card-price-trial = { $price } a month, first { $days } days free.
+premium-card-you-none = Vous : inactif.
+premium-card-you = Toi : { $tier }, depuis { $since }.
+premium-card-server-free = { $server } : Gratuit.
+premium-card-server = { $server } : { $tier }, depuis { $since }.
+premium-card-adds-title = Ce que Silver apporte à { $server }
+premium-card-adds-autoporn = { $channels } Chaînes « autoporn », au rythme que vous choisissez
+premium-card-adds-alerts = { $silver } alerte au lieu de { $free }
+premium-card-adds-extras = Extras pour Starboard et Leveling
+premium-card-adds-identity = Son propre avatar, sa bannière et sa biographie sur ce serveur
+premium-card-price = { $price } par mois.
+premium-card-price-trial = { $price } par mois, les { $days } premiers jours gratuits.
 # max.length: 80
-premium-card-btn-try = Try Silver free for { $days } days
+premium-card-btn-try = Essayez Silver gratuitement pendant { $days } jours
 # max.length: 80
-premium-card-btn-see-silver = See Silver
+premium-card-btn-see-silver = Voir « Silver »
 # max.length: 80
-premium-card-btn-link = I already pay: link my Patreon
+premium-card-btn-link = Je suis déjà abonné : se connecter à mon compte Patreon

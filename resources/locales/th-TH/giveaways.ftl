@@ -42,6 +42,8 @@ giveaway-no-winners = ไม่มีผู้ได้รับรางวั�
 giveaway-btn-label = เข้าร่วมกิจกรรม ({ $entries } สิทธิ์)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } สิทธิ์
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = ปุ่มนี้กำลังติดคูลดาวน์ โปรดลองใหม่อีกครั้งในภายหลัง
 giveaway-btn-removed = ยกเลิกการเข้าร่วมกิจกรรมแจกรางวัลของคุณเรียบร้อยแล้ว! { $emoji }
 giveaway-btn-fail-role-any = คุณต้องมียศอย่างน้อยหนึ่งในยศต่อไปนี้เพื่อเข้าร่วมกิจกรรม: { $roles }

@@ -213,42 +213,42 @@ slash-missing-permissions = Vous ne disposez pas des autorisations requises pour
 
 ## Upsells and tips
 
-upsell-price = { $price } a month.
-upsell-price-trial = { $price } a month, first { $days } days free.
-upsell-price-from = From { $price } a month.
-upsell-price-from-trial = From { $price } a month, first { $days } days free.
+upsell-price = { $price } par mois.
+upsell-price-trial = { $price } par mois, les { $days } premiers jours gratuits.
+upsell-price-from = À partir de { $price } par mois.
+upsell-price-from-trial = À partir de { $price } par mois, les { $days } premiers jours sont gratuits.
 # max.length: 80
-upsell-btn-try = Try Silver free for { $days } days
+upsell-btn-try = Essayez Silver gratuitement pendant { $days } jours
 # max.length: 80
-upsell-btn-see-silver = See Silver
+upsell-btn-see-silver = Voir « Silver »
 # max.length: 80
 upsell-btn-see = Voir Premium
 # max.length: 80
-upsell-btn-support = Ask in the support server
-upsell-autoporn-title = This server has its { $count } Autoporn channels.
-upsell-autoporn-silver = Silver raises it to { $limit }, and lets you choose how often pictures are posted and how many at a time.
-upsell-autoporn-gold = Gold raises it to { $limit }.
-upsell-alerts-title = This server has its { $count } alerts.
-upsell-alerts-silver = Silver raises it to { $silver }, Gold to { $gold }.
-upsell-alerts-gold = Gold raises it to { $limit }.
-upsell-tags-title = A search takes up to { $count } tags.
-upsell-tags-text = With Premium it takes { $limit }. From { $person_price } a month for you, or { $server_price } for the whole server.
-upsell-favourites-title = You have your { $count } favourites.
-upsell-favourites-text = With Premium there is no limit. From { $price } a month.
-upsell-command-title = { $command } is part of { $tier }.
-upsell-command-server-text = { $tier } also raises this server's limits and adds extras to Starboard and Leveling.
-upsell-command-starboard-text = { $tier } also adds role filters, milestones and your own styling to Starboard.
-upsell-command-person-text = From { $price } a month for you.
-upsell-delay-title = Choosing the delay is part of Silver.
-upsell-amount-title = Choosing the amount is part of Silver.
-upsell-panel-lock-text = Silver posts at the pace you choose, from every { $fastest } minutes to once an hour, up to { $amount } pictures at a time, in up to { $channels } channels.
-tip-favourites = Tip: the heart under a picture keeps it in your favourites.
-tip-favourites-list = Tip: { $command } shows the pictures you kept.
-tip-autoporn = Tip: { $command } posts pictures in a channel on its own.
-tip-slash = Tip: this command also works as { $command }.
-tip-dashboard = Tip: every setting is also on [the dashboard]({ $url }).
-tip-support = Tip: stuck, or an idea for her? People answer in [the support server]({ $url }).
-tip-premium-tags = Tip: with [Premium]({ $url }) a search takes { $limit } tags instead of { $free }. From { $price } a month.
-tip-premium-favourites = Tip: with [Premium]({ $url }) your favourites have no limit. From { $price } a month.
-tip-premium-silver = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month, first { $days } days free.
-tip-premium-silver-no-trial = Tip: [Silver]({ $url }) gives this server her own avatar, banner and bio. { $price } a month.
+upsell-btn-support = Posez votre question sur le serveur d'assistance
+upsell-autoporn-title = Ce serveur a ses chaînes Autoporn { $count}.
+upsell-autoporn-silver = La version Silver propose { $limit } et vous permet de choisir la fréquence de publication des photos ainsi que le nombre de photos à publier à chaque fois.
+upsell-autoporn-gold = Gold l'élève à { $limit }.
+upsell-alerts-title = Ce serveur dispose de { $count } nombres d'alertes.
+upsell-alerts-silver = Le Silver l'élève à { $silver }, le Gold à { $gold}.
+upsell-alerts-gold = Gold l'élève à { $limit }.
+upsell-tags-title = Une recherche prend jusqu'à { $count} tags.
+upsell-tags-text = Avec la formule Premium, cela coûte { $limit }. À partir de { $person_price } par mois pour vous, ou { $server_price } pour l'ensemble du serveur.
+upsell-favourites-title = Vous avez vos { $count } favoris.
+upsell-favourites-text = Avec la formule Premium, il n'y a aucune limite. À partir de { $price } par mois.
+upsell-command-title = { $command } fait partie de { $tier }.
+upsell-command-server-text = { $tier } augmente également les limites de ce serveur et ajoute des fonctionnalités supplémentaires à Starboard et Leveling.
+upsell-command-starboard-text = { $tier } permet également d'ajouter des filtres par rôle, des jalons et votre propre style au Starboard.
+upsell-command-person-text = À partir de { $price } pour vous.
+upsell-delay-title = Le choix du délai fait partie du Silver.
+upsell-amount-title = Le choix du montant fait partie du Silver.
+upsell-panel-lock-text = Silver publie au rythme que vous choisissez, toutes les { $fastest } minutes ou une fois par heure, jusqu'à { $amount } photos à la fois, sur un maximum de { $channels } chaînes.
+tip-favourites = Astuce : le cœur situé sous une photo permet de l'ajouter à vos favoris.
+tip-favourites-list = Astuce : { $command } affiche les photos que vous avez conservées.
+tip-autoporn = Astuce : { $command } publie automatiquement des photos dans une chaîne.
+tip-slash = Astuce : cette commande fonctionne également sous la forme { $command }.
+tip-dashboard = Astuce : chaque paramètre est aussi sur [le tableau de bord]({ $url}).
+tip-support = Astuce : tu es bloqué ou tu as une idée à proposer ? Les utilisateurs répondent sur [le forum d'assistance]({ $url }).
+tip-premium-tags = Astuce : avec le Premium ({ $url }), une recherche prend en compte { $limit } tags au lieu de { $free }. À partir de { $price } par mois.
+tip-premium-favourites = Astuce : avec [Premium]({ $url }), vous pouvez enregistrer un nombre illimité de favoris. À partir de { $price } par mois.
+tip-premium-silver = Astuce : [Silver]({ $url }) permet à cette modératrice de disposer de son propre avatar, de sa propre bannière et de sa propre biographie. { $price } par mois, les { $days } premiers jours sont gratuits.
+tip-premium-silver-no-trial = Astuce : [Silver]({ $url }) permet à cette modératrice de disposer de son propre avatar, de sa propre bannière et de sa propre biographie. { $price } par mois.

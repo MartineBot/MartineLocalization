@@ -42,6 +42,8 @@ giveaway-no-winners = Ninguém ganhou
 giveaway-btn-label = Entre no sorteio({ $entries } entradas)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } entradas
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Este botão está em cooldown, tente novamente mais tarde.
 giveaway-btn-removed = Removido com sucesso a sua entrada desse sorteio! { $emoji }
 giveaway-btn-fail-role-any = Você precisa ter pelo menos um dos seguintes cargos para participar deste sorteio: { $roles }

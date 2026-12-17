@@ -19,6 +19,8 @@ help-reptop = Shows top 10 of rep of this server.
 top-image-failed = Sowwy, something went wwong whiwe t-twying t-to get this sewvew t-top image. Pwease twy again watew. { $emoji }
 lvltop-nodata = It wooks wike nyo membews have g-g-gainyed expewience with Mawtinye fow nyow. { $emoji }
 lvltop-lb = { $server } wevews weadewboawd
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = You awe wank #{ $rank } in this sewvew
 top-member-norank = You awe nyot wanked yet in this sewvew
 reptop-nodata = It wooks wike nyo membews have g-g-gainyed wep with Mawtinye fow nyow. { $emoji }

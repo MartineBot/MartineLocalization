@@ -19,6 +19,8 @@ help-reptop = Bu sunucunun en iyi 10 üyesini gösterir.
 top-image-failed = Üzgünüz, bu sunucu üst resmini almaya çalışırken bir şeyler ters gitti. Lütfen daha sonra tekrar deneyin. { $emoji }
 lvltop-nodata = Şimdilik hiçbir üye Martine ile xp kazanmamış gibi görünüyor. { $emoji }
 lvltop-lb = { $server } seviyeler liderlik tablosu
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = Bu sunucuda #{ $rank } rütbesindesiniz
 top-member-norank = Bu sunucuda henüz sıralamada değilsiniz
 reptop-nodata = Şimdilik hiçbir üye Martine ile itibar kazanmamış gibi görünüyor. { $emoji }

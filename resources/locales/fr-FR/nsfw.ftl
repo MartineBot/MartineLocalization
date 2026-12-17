@@ -297,53 +297,53 @@ realbooru-parameter-private-description = Définir à "True" et la commande ne s
 
 ## Upsells and tips
 
-auto-setup-count-on = channel { $count } of { $limit }
-auto-setup-count-off = { $count } of { $limit } channels used
-auto-setup-silver-line = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. First { $days } days free.
-auto-setup-silver-line-no-trial = Silver: your own pace, up to { $amount } pictures at a time, { $channels } channels. { $price } a month.
+auto-setup-count-on = chaîne { $count } de { $limit }
+auto-setup-count-off = { $count } sur { $limit } chaînes utilisées
+auto-setup-silver-line = Silver : à votre rythme, jusqu'à { $amount } photos à la fois, { $channels } chaînes. Les { $days } premiers jours sont gratuits.
+auto-setup-silver-line-no-trial = Silver : à votre rythme, jusqu'à { $amount } photos à la fois, { $channels } chaînes. { $price } par mois.
 # max.length: 80
 auto-setup-see-premium = Voir Premium
-footer-support = Support server
+footer-support = Assistance du serveur
 footer-silver = Silver
-footer-premium-pitch = no limit on favourites, { $tags } tags in a search
-footer-silver-pitch = your own pace, up to { $amount } pictures at a time
-footer-support-pitch = help, news and giveaways
+footer-premium-pitch = pas de limite pour les favoris, {$tags} balise dans la recherche
+footer-silver-pitch = à votre propre rythme, jusqu'à {$amount} photos à la fois
+footer-support-pitch = aide, news, et cadeaux
 
 ## Answers to the heart and the thumbs under a picture
 
 # The first line of the answer when the heart under a picture saved it.
-press-saved = Saved. ❤️
+press-saved = Sauvegardé. ❤️
 # $count is how many favourites the person has with this one, $limit how many they can keep without Premium, $command the command /nsfwfavorites.
-press-saved-count = That's { $count } of your { $limit } favourites. { $command } shows them.
+press-saved-count = Voici { $count } de vos { $limit } favoris. { $command } vous les présente.
 # Read by a person with Premium, who has no limit. $command is the command /nsfwfavorites.
-press-saved-premium = { $command } shows what you kept.
+press-saved-premium = { $command } indique ce que vous avez conservé.
 # $command is the command /nsfw.
-press-command = { $command } gets you a picture from the category you choose.
+press-command = { $command } vous permet d'obtenir une image issue de la catégorie de votre choix.
 # $url is the support server's invite. Keep the square brackets and the parentheses: they make "the support server" a link.
-press-support = A picture that should not be here, or an idea for her? People answer in [the support server]({ $url }).
+press-support = Une image qui n'a rien à faire ici, ou une suggestion pour elle ? Les utilisateurs répondent sur [l'assistance du serveur]({ $url }).
 # $count and $limit as in press-saved-count; $price is Premium's monthly price for one person.
-press-near-limit = That's { $count } of your { $limit } favourites. With Premium there is no limit, from { $price } a month.
+press-near-limit = Voici { $count } de vos { $limit } favoris. Avec l'abonnement Premium, il n'y a aucune limite, à partir de { $price } par mois.
 # max.length: 80
 press-btn-see-premium = Voir Premium
 # The first line of the answer when the thumb up under a picture was pressed.
 press-liked = Liked. 👍
 # $command is the command /nsfwlikes.
-press-liked-list = { $command } shows the pictures you liked.
+press-liked-list = { $command } affiche les photos que vous avez aimées.
 # $command is the command /nsfwleaderboard.
-press-liked-board = { $command } shows what people liked most.
+press-liked-board = { $command } montre ce que les gens aiment le plus.
 # The first line of the answer when the thumb down under a picture was pressed.
-press-disliked = Noted. 👎
+press-disliked = Disliked. 👎
 # $label is the report button's label exactly as it shows under that picture.
-press-disliked-report = Should it not be here at all? "{ $label }" under the picture sends it to the staff.
+press-disliked-report = Ne devrait-il pas être ici du tout ? "{ $label }" sous l'image l'envoie au personnel.
 # The first line when a person who had disliked a picture now likes it.
-press-changed-to-like = You changed your vote to a like!
+press-changed-to-like = Tu as transformé ton vote en « like » !
 # The first line when a person who had liked a picture now dislikes it.
-press-changed-to-dislike = You changed your vote to a dislike.
+press-changed-to-dislike = Tu as transformé ton vote en « dislike ».
 
 ## Liked this week
 
 # The title of a weekly post of three pictures people liked, posted in an Autoporn channel.
-liked-title = Liked this week
-liked-text = Three pictures people gave a thumb up this week.
+liked-title = A aimé cette semaine
+liked-text = Trois images que les gens ont donné un like cette semaine.
 # The small line under that post.
-liked-small = 👍 under a picture puts it in next week's draw.
+liked-small = 👍 sous une image pour le tirage de la semaine prochaine.

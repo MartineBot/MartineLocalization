@@ -42,6 +42,8 @@ giveaway-no-winners = Ніхто не виграв
 giveaway-btn-label = Участь у розіграші (заявок: { $entries })
 # max.length: 45
 giveaway-btn-label-ended = заявок: { $entries }
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Ця кнопка відновлюється, спробуйте пізніше.
 giveaway-btn-removed = Вашу заявку успішно видалено з цієї роздачі! { $emoji }
 giveaway-btn-fail-role-any = You need to have at least one of the following roles to enter this giveaway: { $roles }

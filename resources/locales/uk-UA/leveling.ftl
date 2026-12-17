@@ -19,6 +19,8 @@ help-reptop = Показує 10 найпопулярніших репутаці�
 top-image-failed = На жаль, сталася помилка під час спроби отримати це зображення сервера. Будь ласка, спробуйте пізніше. { $emoji }
 lvltop-nodata = Схоже, наразі жоден з учасників не набув досвіду з Martine. { $emoji }
 lvltop-lb = Таблиця лідерів рівнів { $server }
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = Ви займаєте ранг #{ $rank } на цьому сервері
 top-member-norank = Ви ще не в рейтингу на цьому сервері
 reptop-nodata = Схоже, наразі жоден учасник не отримав репутацію Martine. { $emoji }

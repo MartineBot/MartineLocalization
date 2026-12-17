@@ -43,6 +43,8 @@ giveaway-no-winners = Personne n'a gagné
 giveaway-btn-label = Participer au giveaway ({ $entries } participants)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } participants
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = Ce bouton est en cooldown, réessaie plus tard.
 giveaway-btn-removed = Tu as bien retiré ta participation de ce giveaways ! { $emoji }
 giveaway-btn-fail-role-any = Tu dois avoir au moins l'un de ces rôles pour participer à ce giveaway : { $roles }

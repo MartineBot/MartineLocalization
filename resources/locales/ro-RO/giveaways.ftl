@@ -42,6 +42,8 @@ giveaway-no-winners = No one won
 giveaway-btn-label = Enter giveaway ({ $entries } entries)
 # max.length: 45
 giveaway-btn-label-ended = { $entries } entries
+# max.length: 80
+giveaway-page-button = See the giveaway
 giveaway-btn-spammy = This button is on cooldown, please try again later.
 giveaway-btn-removed = Successfully removed your entry from this giveaway! { $emoji }
 giveaway-btn-fail-role-any = You need to have at least one of the following roles to enter this giveaway: { $roles }

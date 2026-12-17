@@ -19,6 +19,8 @@ help-reptop = Muestra el top 10 de reputación de este servidor.
 top-image-failed = Lo siento, no pudimos obtener la imagen del top de este servidor. Inténtalo de nuevo más tarde. { $emoji }
 lvltop-nodata = Parece que ningún miembro ha ganado experiencia con Martine por ahora. { $emoji }
 lvltop-lb = Tabla de niveles de { $server }
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = Estás en el puesto #{ $rank } en este servidor
 top-member-norank = Aún no estás clasificado en este servidor
 reptop-nodata = Parece que ningún miembro ha ganado reputación con Martine por ahora. { $emoji }

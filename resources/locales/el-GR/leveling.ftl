@@ -19,6 +19,8 @@ help-reptop = Εμφανίζει τα 10 κορυφαία rep αυτού του 
 top-image-failed = Συγγνώμη, κάτι πήγε στραβά κατά την προσπάθεια να ληφθεί αυτή η κορυφαία εικόνα του διακομιστή. Παρακαλώ δοκιμάστε ξανά αργότερα. { $emoji }
 lvltop-nodata = Φαίνεται ότι κανένα μέλος δεν έχει αποκτήσει exp με τη Martine προς το παρόν. { $emoji }
 lvltop-lb = { $server } πίνακας κατάταξης levels
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = Είσαι στην κατάταξη #{ $rank } σε αυτόν τον διακομιστή
 top-member-norank = Δεν έχετε καταταγεί ακόμα σε αυτόν τον διακομιστή
 reptop-nodata = Φαίνεται ότι κανένα μέλος δεν έχει κερδίσει rep με Martine για τώρα. { $emoji }

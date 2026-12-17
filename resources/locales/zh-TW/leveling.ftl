@@ -19,6 +19,8 @@ help-reptop = Shows top 10 of rep of this server.
 top-image-failed = Sorry, something went wrong while trying to get this server top image. Please try again later. { $emoji }
 lvltop-nodata = It looks like no members have gained experience with Martine for now. { $emoji }
 lvltop-lb = { $server } levels leaderboard
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = You are rank #{ $rank } in this server
 top-member-norank = You are not ranked yet in this server
 reptop-nodata = It looks like no members have gained rep with Martine for now. { $emoji }

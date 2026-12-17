@@ -19,6 +19,8 @@ help-reptop = แสดง 10 อันดับแรกที่มีคะ�
 top-image-failed = ขออภัย เกิดข้อผิดพลาดขณะดึงรูปภาพอันดับของเซิร์ฟเวอร์ โปรดลองอีกครั้งในภายหลัง { $emoji }
 lvltop-nodata = ดูเหมือนว่าจะยังไม่มีสมาชิกคนไหนได้รับค่า EXP กับ Martine เลยในตอนนี้ { $emoji }
 lvltop-lb = ตารางอันดับเลเวลของเซิร์ฟเวอร์ { $server }
+# max.length: 80
+lvltop-page-button = See the full leaderboard
 top-member-rank = คุณอยู่อันดับที่ #{ $rank } ในเซิร์ฟเวอร์นี้
 top-member-norank = คุณยังติดไม่มีอันดับในเซิร์ฟเวอร์นี้
 reptop-nodata = ดูเหมือนว่าจะยังไม่มีสมาชิกคนไหนได้รับคะแนน Rep กับ Martine เลยในตอนนี้ { $emoji }
