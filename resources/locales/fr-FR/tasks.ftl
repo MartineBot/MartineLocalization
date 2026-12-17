@@ -1,19 +1,19 @@
 # $count is the number of paused alerts in this channel, $limit the number the server keeps per platform, $link the server's Alerts page.
 premium-end-notice-ended =
     { $count ->
-        [one] L'abonnement Premium a pris fin sur ce serveur ; par conséquent, 1 alerte dans cette chaine est suspendue.
-       *[autre] L'abonnement Premium a pris fin sur ce serveur ; par conséquent, { $count } alertes de cette chaine sont suspendues.
-    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut renouveler l'abonnement ou choisir les alertes à conserver depuis le tableau de bord : { $link }
+        [one] Premium ended on this server, so 1 alert in this channel is paused.
+       *[other] Premium ended on this server, so { $count } alerts in this channel are paused.
+    } On each platform the server keeps its { $limit } oldest alerts. News alerts (games, deals, drivers, card sets, anime and status) count together. An admin can renew, or choose which alerts to keep, on the dashboard: { $link }
 premium-end-notice-tier =
     { $count ->
-        [one] Le niveau Premium de ce serveur a changé ; par conséquent, 1 alerte dans cette chaine est suspendue.
-       *[autre] Le niveau Premium de ce serveur a changé ; par conséquent, { $count } alertes de cette chaine sont suspendues.
-    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut passer à un niveau supérieur ou choisir les alertes à conserver depuis le tableau de bord : { $link }
+        [one] This server's Premium tier changed, so 1 alert in this channel is paused.
+       *[other] This server's Premium tier changed, so { $count } alerts in this channel are paused.
+    } On each platform the server keeps its { $limit } oldest alerts. News alerts (games, deals, drivers, card sets, anime and status) count together. An admin can go back up a tier, or choose which alerts to keep, on the dashboard: { $link }
 premium-end-notice-over-limit =
     { $count ->
-        [one] Ce serveur a dépassé le nombre d'alertes autorisé par son forfait ; par conséquent, 1 alerte de cette chaine est désormais suspendue.
-       *[autre] Ce serveur a plus d'alertes que ne le permet son forfait ; par conséquent, { $count } alertes de cette chaine sont désormais suspendues.
-    } Sur chaque plateforme, le serveur conserve ses { $limit } alertes les plus anciennes. Un administrateur peut consulter la version Premium ou choisir les alertes à conserver depuis le tableau de bord : { $link }
+        [one] This server has more alerts than its plan allows, so 1 alert in this channel is now paused.
+       *[other] This server has more alerts than its plan allows, so { $count } alerts in this channel are now paused.
+    } On each platform the server keeps its { $limit } oldest alerts. News alerts (games, deals, drivers, card sets, anime and status) count together. An admin can see Premium, or choose which alerts to keep, on the dashboard: { $link }
 # $server is the server's name.
 premium-end-owner-title = L'abonnement Premium a pris fin le { $server }
 # $link is the Premium page.
